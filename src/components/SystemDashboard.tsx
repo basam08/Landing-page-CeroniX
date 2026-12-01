@@ -53,19 +53,18 @@ export default function SystemDashboard() {
         {/* top bar */}
         <div className="flex items-center justify-between mb-6">
           <div>
-            <p className="text-xs text-white/40 tracking-wide">SISTEMA SVA</p>
-            <p className="text-sm font-semibold">Panel en tiempo real</p>
+            <p className="text-xs text-white/40 tracking-wide">SISTEMA DE CRECIMIENTO</p>
+            <p className="text-sm font-semibold">Panel de eventos</p>
           </div>
-          <div className="flex items-center gap-2 text-xs text-white/50">
-            <span className="h-1.5 w-1.5 rounded-full bg-white animate-pulse-soft" />
-            En vivo
-          </div>
+          <p className="shrink-0 rounded-full border border-white/30 px-3 py-1 text-xs text-white/70">
+            Ejemplo ilustrativo
+          </p>
         </div>
 
         {/* stat tiles */}
         <div className="grid grid-cols-3 gap-3 mb-6">
           {[
-            { label: "Leads hoy", value: leads },
+            { label: "Leads", value: leads },
             { label: "Citas agendadas", value: citas },
             { label: "% automatizado", value: auto, suffix: "%" },
           ].map((s) => (

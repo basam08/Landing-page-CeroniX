@@ -7,7 +7,7 @@ import { getAllPosts, type Sector } from "@/lib/blog";
 export const metadata: Metadata = {
   title: "Blog",
   description:
-    "Automatización B2B, cualificación de leads y Sistema SVA: guías prácticas de Ceronix para consultoras, servicios locales y real estate.",
+    "Automatización B2B, cualificación de leads y Sistema de Crecimiento: guías prácticas de Ceronix para consultoras, servicios locales y real estate.",
   alternates: {
     canonical: "/blog",
   },

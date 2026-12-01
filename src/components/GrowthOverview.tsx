@@ -7,21 +7,23 @@ import SectionFade from "./SectionFade";
 const CAPTIONS = [
   {
     title: "Web Hub",
-    desc: "El cuartel general digital que captura autoridad",
+    desc: "Tu web con reservas o ventas, abierta las 24 horas",
   },
   {
-    title: "Motor SVA",
-    desc: "Automatización 24/7 de citas, filtros y seguimientos",
+    title: "Motor de Crecimiento",
+    desc: "Respuestas, citas, tareas repetidas y redes con vídeo hecho con IA",
   },
   {
-    title: "MVP Ignition",
-    desc: "Activación rápida de bases de datos antiguas",
+    title: "Arranque en 2 semanas",
+    desc: "Primera versión en torno a 2 semanas; puede variar según el proyecto",
   },
 ];
 
-export default function SvaOverview() {
+export default function GrowthOverview() {
   return (
-    <section id="sistema" className="relative bg-white py-16 md:py-24">
+    <section id="sistema-de-crecimiento" className="relative bg-white py-16 md:py-24">
+      {/* Los enlaces antiguos a #sistema siguen llegando aquí */}
+      <span id="sistema" className="absolute top-0" aria-hidden="true" />
       <SectionFade from="black" />
       <div className="mx-auto max-w-6xl px-6 lg:px-10">
         <motion.div

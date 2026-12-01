@@ -5,10 +5,6 @@ import SectionFade from "./SectionFade";
 
 const ITEMS = [
   {
-    title: "Sin permanencia",
-    desc: "Te quedas por resultados, no por contrato. Cancelas cuando quieras.",
-  },
-  {
     title: "Respuesta en 24h",
     desc: "Cualquier duda o incidencia, contestada por una persona real en menos de un día.",
   },
@@ -33,7 +29,7 @@ export default function TrustBand() {
           Diseñado para generar confianza, no fricción.
         </motion.h2>
 
-        <div className="grid md:grid-cols-3 gap-10">
+        <div className="grid md:grid-cols-2 gap-10">
           {ITEMS.map((item, i) => (
             <motion.div
               key={item.title}

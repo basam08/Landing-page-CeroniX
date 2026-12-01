@@ -4,10 +4,11 @@ import { motion } from "framer-motion";
 import SectionFade from "./SectionFade";
 
 const ROWS = [
-  { component: "Web Hub", func: "Generación de autoridad", impact: "Media-Alta", roi: "Largo Plazo" },
-  { component: "MVP Ignition", func: "Recuperación de caja", impact: "Muy Alta", roi: "Inmediato (7-15d)" },
-  { component: "SVA Engine", func: "Escalabilidad y cierre", impact: "Alta", roi: "Medio Plazo" },
-  { component: "Ecosistema Completo", func: "Dominio de mercado", impact: "Exponencial", roi: "Máximo" },
+  { component: "Web Hub", func: "Web con reservas o ventas", solves: "Que puedan reservar o comprar a cualquier hora" },
+  { component: "Motor de Crecimiento", func: "Automatización", solves: "Respuestas, citas y tareas repetidas" },
+  { component: "Redes con IA", func: "Edición de vídeo y calendario", solves: "Preparar tus vídeos sin que te quite tiempo" },
+  { component: "Arranque en 2 semanas", func: "Primera versión", solves: "Empezar a usar el sistema cuanto antes" },
+  { component: "Ecosistema Completo", func: "Todo conectado", solves: "Tu web, tu atención al cliente y tus redes en un sistema" },
 ];
 
 export default function PerformanceMatrix() {
@@ -20,7 +21,7 @@ export default function PerformanceMatrix() {
             MATRIZ DE RENDIMIENTO
           </p>
           <h2 className="text-4xl md:text-5xl font-extrabold tracking-tight text-balance text-black">
-            Cada pieza, su impacto.
+            Cada pieza, para qué sirve.
           </h2>
         </div>
 
@@ -41,10 +42,7 @@ export default function PerformanceMatrix() {
                   FUNCIÓN CLAVE
                 </th>
                 <th className="px-6 py-4 text-xs font-bold tracking-wide text-black/50">
-                  IMPACTO DE VENTAS
-                </th>
-                <th className="px-6 py-4 text-xs font-bold tracking-wide text-black/50">
-                  ROI ESPERADO
+                  QUÉ RESUELVE
                 </th>
               </tr>
             </thead>
@@ -58,10 +56,7 @@ export default function PerformanceMatrix() {
                 >
                   <td className="px-6 py-5 font-semibold text-black">{row.component}</td>
                   <td className="px-6 py-5 text-black/65">{row.func}</td>
-                  <td className="px-6 py-5">
-                    <span className="text-black font-medium">{row.impact}</span>
-                  </td>
-                  <td className="px-6 py-5 text-black/65">{row.roi}</td>
+                  <td className="px-6 py-5 text-black/65">{row.solves}</td>
                 </tr>
               ))}
             </tbody>

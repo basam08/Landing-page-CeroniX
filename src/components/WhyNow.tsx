@@ -6,19 +6,15 @@ import { useTiltHover } from "@/hooks/useTiltHover";
 const REASONS = [
   {
     title: "Precio de fundador",
-    desc: "Los primeros clientes fijan su tarifa antes de que el sistema escale de precio. No vuelve a estar tan barato.",
+    desc: "Los primeros clientes fijan su tarifa antes de que el sistema escale de precio.",
   },
   {
     title: "Acceso directo al equipo",
     desc: "Hablas con quien construye el sistema, no con un soporte de turno. Cambios y ajustes sin intermediarios.",
   },
   {
-    title: "Implementación en 2 semanas",
-    desc: "MVP Ignition activa tus primeros resultados y el resto del sistema queda desplegado en torno a 2 semanas (puede variar según el proyecto).",
-  },
-  {
-    title: "Sin permanencia",
-    desc: "Si no funciona para tu negocio, te vas. No hay letra pequeña ni contrato que te ate.",
+    title: "Primera versión en torno a 2 semanas",
+    desc: "Tu primera versión funcionando en torno a 2 semanas. El plazo puede variar según el proyecto.",
   },
 ];
 
@@ -58,7 +54,7 @@ export default function WhyNow() {
           </h2>
         </div>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {REASONS.map((r, i) => (
             <ReasonCard key={r.title} r={r} index={i} />
           ))}

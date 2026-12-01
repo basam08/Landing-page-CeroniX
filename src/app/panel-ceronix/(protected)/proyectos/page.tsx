@@ -4,7 +4,7 @@ import { TaskRow, type Task } from "../TaskRow";
 
 const COLUMNS = [
   { key: "servicios", label: "Servicios" },
-  { key: "mentemprende", label: "Mente Emprende" },
+  { key: "mentemprende", label: "Mentemprende" },
   { key: "marca_personal", label: "Marca personal" },
 ] as const;
 

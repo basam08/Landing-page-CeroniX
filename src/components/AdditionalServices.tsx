@@ -57,8 +57,8 @@ const SERVICES = [
         />
       </>
     ),
-    title: "Edición de vídeo",
-    desc: "Edición de vídeo profesional y efectiva para contenido de marca, redes sociales y material de ventas, pensada para convertir audiencia en clientes.",
+    title: "Redes con IA",
+    desc: "Grabas tus vídeos, los editamos con IA y te los devolvemos para que los revises y los publiques.",
   },
 ];
 
@@ -111,7 +111,7 @@ export default function AdditionalServices() {
             TAMBIÉN CONSTRUIMOS
           </p>
           <h2 className="text-4xl md:text-5xl font-extrabold tracking-tight text-balance text-black">
-            Más allá del núcleo SVA.
+            Más allá del núcleo.
           </h2>
         </div>
 

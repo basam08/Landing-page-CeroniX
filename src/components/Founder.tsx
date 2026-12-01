@@ -16,14 +16,16 @@ const personJsonLd = {
     url: SITE_URL,
   },
   image: `${SITE_URL}/basam-el-sbeiai-ceo.png`,
-  url: `${SITE_URL}/#sobre-mi`,
+  url: `${SITE_URL}/#nuestro-equipo`,
   description:
     "Fundador y CEO de Ceronix, empresa tecnológica enfocada en el desarrollo de software, aplicaciones y soluciones basadas en inteligencia artificial.",
 };
 
 export default function Founder() {
   return (
-    <section id="sobre-mi" className="relative bg-white py-24 md:py-32">
+    <section id="nuestro-equipo" className="relative bg-white py-24 md:py-32">
+      {/* Los enlaces antiguos a #sobre-mi siguen llegando aquí */}
+      <span id="sobre-mi" className="absolute top-0" aria-hidden="true" />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
@@ -31,7 +33,7 @@ export default function Founder() {
       <div className="mx-auto max-w-6xl px-6 lg:px-10">
         <div className="max-w-2xl mb-16">
           <p className="text-sm font-semibold tracking-wide text-black/50 mb-3">
-            SOBRE MÍ
+            NUESTRO EQUIPO
           </p>
           <h2 className="text-4xl md:text-5xl font-extrabold tracking-tight text-balance text-black">
             La persona detrás de Ceronix.
@@ -73,7 +75,7 @@ export default function Founder() {
               <p>
                 Con 18 años, estoy construyendo Ceronix desde cero mientras
                 continúo mis estudios. He desarrollado proyectos propios
-                como Mente Emprende, una aplicación educativa centrada en
+                como Mentemprende, una aplicación educativa centrada en
                 emprendimiento, y he trabajado en soluciones de software
                 para negocios.
               </p>

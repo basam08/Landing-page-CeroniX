@@ -6,23 +6,19 @@ import { motion, AnimatePresence } from "framer-motion";
 const FAQS = [
   {
     q: "¿Quién es Basam El Sbeiai?",
-    a: "Basam El Sbeiai es el fundador y CEO de Ceronix. Con 18 años, está construyendo Ceronix desde cero mientras continúa sus estudios, combinando desarrollo de software, aplicaciones e inteligencia artificial. También ha creado Mente Emprende, una aplicación educativa centrada en emprendimiento.",
+    a: "Basam El Sbeiai es el fundador y CEO de Ceronix. Con 18 años, está construyendo Ceronix desde cero mientras continúa sus estudios, combinando desarrollo de software, aplicaciones e inteligencia artificial. También ha creado Mentemprende, una aplicación educativa centrada en emprendimiento.",
   },
   {
-    q: "¿Qué es el Sistema SVA de Ceronix?",
-    a: "Es el ecosistema integrado de Ceronix, compuesto por tres capas: Web Hub (tu web como vendedor que trabaja 24/7), Motor SVA (automatización de citas, cualificación y seguimiento) y MVP Ignition (activación de resultados en torno a 2 semanas). Las tres capas trabajan juntas para automatizar ventas y operaciones B2B.",
+    q: "¿Qué es el Sistema de Crecimiento?",
+    a: "Es la combinación de tres cosas: tu web (con reservas o ventas), automatización de tareas y atención al cliente, y redes sociales con vídeo editado con IA.",
   },
   {
-    q: "¿Qué servicios ofrece Ceronix además del Sistema SVA?",
-    a: "También desarrollamos chatbots con IA para automatizar consultas y atención al cliente, y aplicaciones móviles personalizadas para empresas que necesitan gestionar clientes, ofrecer servicios o crear nuevas experiencias digitales.",
+    q: "¿Qué otros servicios ofrecéis?",
+    a: "Chatbots, aplicaciones, bots de llamada con IA y redes con IA.",
   },
   {
-    q: "¿Cuánto tiempo tarda en implementarse el sistema?",
-    a: "MVP Ignition activa tus primeros resultados y el resto del sistema, Web Hub y Motor SVA, queda desplegado en torno a 2 semanas. El plazo exacto puede variar según el proyecto.",
-  },
-  {
-    q: "¿Hay permanencia o contrato a largo plazo?",
-    a: "Todos nuestros servicios incluyen un contrato de mantenimiento que se renueva cada año. No hay permanencia forzada más allá de eso: si el sistema no funciona para tu negocio, simplemente no se renueva, sin letra pequeña.",
+    q: "¿Cuánto tarda la implementación y hay permanencia?",
+    a: "La primera versión está en torno a 2 semanas; el plazo puede variar según el proyecto. La duración y las condiciones se acuerdan en cada contrato y se explican antes de firmar.",
   },
 ];
 

@@ -59,9 +59,9 @@ export default function FinalCta() {
       <div className="relative mx-auto max-w-7xl px-6 lg:px-10 grid lg:grid-cols-2 gap-16 items-center">
         <div>
           <h2 className="text-4xl md:text-6xl font-extrabold tracking-tight leading-tight text-balance text-black">
-            Automatización sin límites.
+            Automatización, web y redes.
             <br />
-            Crecimiento garantizado.
+            Un solo sistema.
           </h2>
           <p className="mt-5 text-xl text-black/60 font-medium">
             El futuro de tu negocio es hoy.
@@ -78,7 +78,7 @@ export default function FinalCta() {
                 <rect x="3" y="5" width="18" height="16" rx="2" stroke="currentColor" strokeWidth="1.8" />
                 <path d="M3 9h18M8 3v4M16 3v4" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
               </svg>
-              Agenda una llamada (Calendly)
+              Agenda una llamada
             </a>
             <a
               href="https://wa.me/34633772281"
@@ -135,6 +135,7 @@ export default function FinalCta() {
                   <option value="b2b">B2B / Consultoría</option>
                   <option value="local">Servicios Locales</option>
                   <option value="realestate">Real Estate</option>
+                  <option value="creadores">Creadores y marcas personales</option>
                   <option value="otro">Otro</option>
                 </select>
               </div>

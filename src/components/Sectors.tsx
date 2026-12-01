@@ -19,7 +19,7 @@ const SECTORS = [
     id: "local",
     title: "Servicios Locales",
     subtitle: "Citas automáticas 24/7",
-    desc: "Clínicas, gimnasios, peluquerías: sin recepcionista. Tus clientes se reservan en tu calendario real desde la web. El SVA gestiona todo. Tú solo atiende. Crecimiento sin contratar.",
+    desc: "Clínicas, gimnasios, peluquerías: sin recepcionista. Tus clientes se reservan en tu calendario real desde la web. El sistema gestiona las reservas. Tú solo atiende. Crecimiento sin contratar.",
     metric: "Agenda llena sin recepcionista",
     cta: "Implementación para locales",
     image:
@@ -38,7 +38,7 @@ const SECTORS = [
   {
     id: "empresarios",
     title: "Empresarios",
-    subtitle: "Automatización para tu marca personal",
+    subtitle: "Automatización y redes para tu marca personal",
     desc: "Centraliza tu agenda, cualifica a quien te contacta y deja que el sistema filtre antes de que pierdas tiempo en reuniones que no van a ningún lado. Tu marca personal, trabajando sola.",
     metric: "Menos tiempo filtrando, más tiempo cerrando",
     cta: "Solución para empresarios",

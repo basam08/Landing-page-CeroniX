@@ -1,9 +1,10 @@
 import Nav from "@/components/Nav";
 import Hero from "@/components/Hero";
 import ContrastRings from "@/components/ContrastRings";
-import SvaOverview from "@/components/SvaOverview";
-import SvaBreakdown from "@/components/SvaBreakdown";
+import GrowthOverview from "@/components/GrowthOverview";
+import GrowthBreakdown from "@/components/GrowthBreakdown";
 import AdditionalServices from "@/components/AdditionalServices";
+import SocialAI from "@/components/SocialAI";
 import Metrics from "@/components/Metrics";
 import Sectors from "@/components/Sectors";
 import ConnectSection from "@/components/ConnectSection";
@@ -26,12 +27,13 @@ export default function Home() {
         <Hero />
         <ContrastRings
           eyebrow="EL NÚCLEO CERONIX"
-          heading="Un sistema. Tres capas en equilibrio."
-          text="Cada anillo representa una capa del ecosistema girando en sincronía: Web Hub, Motor SVA y MVP Ignition. Ninguna funciona sola — juntas sostienen el crecimiento."
+          heading="Un sistema de crecimiento. Tres capas."
+          text="Cada anillo representa una capa del sistema: Web Hub, Motor de Crecimiento y Arranque en 2 semanas. Cada una se apoya en las otras dos."
         />
-        <SvaOverview />
-        <SvaBreakdown />
+        <GrowthOverview />
+        <GrowthBreakdown />
         <AdditionalServices />
+        <SocialAI />
         <Metrics />
         <Sectors />
         <ConnectSection />
@@ -44,7 +46,7 @@ export default function Home() {
         <ContrastRings
           eyebrow="EL RESULTADO"
           heading="De la fricción al equilibrio."
-          text="Negocios que antes dependían de procesos manuales y publicidad constante, hoy operan con un sistema que se sostiene solo — captando, cualificando y cerrando sin pausa."
+          text="Pasas de hacerlo todo a mano a tener un sistema que trabaja contigo: tu web, tu atención al cliente y tus redes, conectados."
           reverse
         />
         <PerformanceMatrix />

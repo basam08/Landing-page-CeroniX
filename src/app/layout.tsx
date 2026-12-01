@@ -9,9 +9,9 @@ const inter = Inter({
 });
 
 const SITE_URL = "https://ceronix.es";
-const TITLE = "Ceronix - Automatización B2B sin Límites | Sistema SVA";
+const TITLE = "Ceronix · Web, automatización y redes con IA para tu negocio";
 const DESCRIPTION =
-  "Ecosistema integrado de automatización para ventas y operaciones B2B. Web, automatización de ventas y activación rápida de resultados con el Sistema SVA de Ceronix.";
+  "Sistema de crecimiento para negocios: web con reservas, automatización y redes sociales con vídeo editado con IA. Hablamos y lo ves funcionando.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -26,7 +26,8 @@ export const metadata: Metadata = {
     "software ventas",
     "automatización empresarial",
     "marketing automation",
-    "Sistema SVA",
+    "Sistema de Crecimiento",
+    "redes sociales con IA",
     "Ceronix",
     "agencia de automatización",
     "IA para ventas",
@@ -56,8 +57,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: TITLE,
-    description:
-      "El ecosistema que convierte tráfico frío en caja. Web Hub, Motor SVA y MVP Ignition integrados.",
+    description: DESCRIPTION,
     url: SITE_URL,
     siteName: "Ceronix",
     images: [

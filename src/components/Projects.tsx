@@ -38,7 +38,7 @@ export default function Projects() {
             <div className="h-28 w-28 rounded-3xl bg-white p-5 shadow-xl shadow-black/40">
               <Image
                 src="/logo-mente-emprende.png"
-                alt="Mente Emprende"
+                alt="Mentemprende"
                 width={112}
                 height={112}
                 className="h-full w-full object-contain"
@@ -48,18 +48,16 @@ export default function Projects() {
 
           <div className="p-8 md:p-10 flex flex-col flex-1 justify-center">
             <h3 className="text-2xl md:text-3xl font-bold text-white mb-3">
-              Mente Emprende
+              Mentemprende
             </h3>
             <p className="text-white/65 text-sm md:text-base leading-relaxed mb-4">
-              La app que enseña a emprender jugando: cursos prácticos sobre
-              modelos de negocio reales, rachas diarias, XP y ligas semanales
-              para no abandonar. Dentro vive{" "}
-              <span className="text-white font-semibold">Basam IA</span>, un
-              mentor con inteligencia artificial que te da feedback
-              personalizado en cada ejercicio.
+              App para aprender a emprender, con lecciones cortas, misiones
+              diarias y{" "}
+              <span className="text-white font-semibold">Basam IA</span>, tu
+              mentor.
             </p>
             <p className="text-white/45 text-sm mb-8">
-              Esto es solo el comienzo — Mente Emprende va a evolucionar hacia
+              Esto es solo el comienzo — Mentemprende va a evolucionar hacia
               mucho más.
             </p>
             <a
@@ -68,7 +66,7 @@ export default function Projects() {
               rel="noopener noreferrer"
               className="self-start inline-flex items-center justify-center rounded-full bg-white hover:bg-white/85 px-6 py-3 text-sm font-semibold text-black transition-colors"
             >
-              Descubre Mente Emprende →
+              Descubre Mentemprende →
             </a>
           </div>
         </motion.div>

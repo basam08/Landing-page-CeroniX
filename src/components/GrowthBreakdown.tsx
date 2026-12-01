@@ -19,7 +19,7 @@ function WebHubMockup() {
   );
 }
 
-function MotorSvaMockup() {
+function EngineMockup() {
   const rows = [70, 55, 82];
   return (
     <div className="h-full w-full rounded-2xl bg-white/[0.06] p-5 flex flex-col justify-center gap-4">
@@ -36,7 +36,7 @@ function MotorSvaMockup() {
   );
 }
 
-function MvpIgnitionMockup() {
+function LaunchMockup() {
   return (
     <div className="h-full w-full rounded-2xl bg-white/[0.06] p-5 flex items-end justify-center gap-3">
       {[40, 70, 55, 90, 65].map((h, i) => (
@@ -55,53 +55,44 @@ const CARDS = [
     id: "web-hub",
     eyebrow: "Web Hub",
     title: "El Cuartel General",
-    desc: "Tu web no es un folleto digital. Es tu vendedor que trabaja mientras duermes. Generación instantánea de autoridad, captura de leads cualificados, centralización de datos para optimizar cada euro invertido.",
+    desc: "Tu web con reservas o ventas, abierta las 24 horas.",
     points: [
-      "Formularios y CTAs que alimentan directo al SVA",
-      "Google Analytics + Meta Pixel integrados",
-      "Autoridad instantánea con diseño premium",
-      "Atribución de ventas: sabemos qué botón convierte",
+      "Formularios y botones que llegan directos a tu sistema",
+      "Reservas o ventas desde tu propia web",
+      "Diseño cuidado y adaptado al móvil",
     ],
-    stat: "30%",
-    statLabel: "Incremento típico en cierres",
     cta: "Ver ejemplos de Web Hub",
     Mockup: WebHubMockup,
   },
   {
-    id: "motor-sva",
-    eyebrow: "Motor SVA",
-    title: "24/7 Sin Intervención",
-    desc: "El SVA es tu equipo de ventas automatizado. Gestiona citas, cualifica clientes, hace seguimiento y cierra. El filtro cotizador asegura que solo hables con gente con presupuesto. El autoservicio de agendas permite que clientes se reserven sin tu intervención.",
+    id: "motor-crecimiento",
+    eyebrow: "Motor de Crecimiento",
+    title: "Menos tareas repetidas",
+    desc: "Automatiza respuestas, citas y tareas repetidas, y mantiene tus redes activas con vídeo hecho con IA.",
     points: [
-      "Inyección directa de leads desde web → WhatsApp/Email",
-      "Cualificación automática (Filtro Cotizador)",
-      "Autoservicio de agendas 24/7 sincronizado",
-      "Seguimiento sin intervención humana",
+      "Avisos desde la web a WhatsApp o email",
+      "Preguntas previas para filtrar solicitudes (Filtro Cotizador)",
+      "Reservas conectadas con tu calendario",
+      "Vídeo editado con IA que revisas antes de publicar",
     ],
-    stat: "70%",
-    statLabel: "Automatización de tareas manuales",
     cta: "Demostración en vivo",
-    Mockup: MotorSvaMockup,
+    Mockup: EngineMockup,
   },
   {
-    id: "mvp-ignition",
-    eyebrow: "MVP Ignition",
-    title: "Resultados en 2 semanas",
-    desc: "No esperes 6 meses para ver ROI. El MVP reactiva tu base de datos antigua con el web + SVA. Es tu ‘Caballo de Troya’: inyecta caja inmediata sin gastar en publicidad externa. Financia toda la infraestructura con ganancias propias.",
+    id: "arranque",
+    eyebrow: "Arranque en 2 semanas",
+    title: "Tu primera versión",
+    desc: "Tu primera versión funcionando en torno a 2 semanas. El plazo puede variar según el proyecto.",
     points: [
-      "Reactivación de bases de datos en torno a 2 semanas",
-      "ROI temprano, dentro de las primeras semanas (varía según el proyecto)",
-      "Caja inicial para financiar el ecosistema completo",
-      "Sin depender de publicidad externa",
+      "Ves qué se instala y cómo funciona",
+      "Hablas con quien construye el sistema",
     ],
-    stat: "2 sem",
-    statLabel: "Primer impacto visible en caja",
-    cta: "Hablar sobre activación",
-    Mockup: MvpIgnitionMockup,
+    cta: "Hablar sobre el arranque",
+    Mockup: LaunchMockup,
   },
 ];
 
-export default function SvaBreakdown() {
+export default function GrowthBreakdown() {
   return (
     <section id="desglose" className="relative bg-white py-24 md:py-32">
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
@@ -145,11 +136,6 @@ export default function SvaBreakdown() {
                     </li>
                   ))}
                 </ul>
-
-                <div className="flex items-baseline gap-3 mb-6">
-                  <span className="text-4xl font-extrabold text-black">{card.stat}</span>
-                  <span className="text-sm text-black/45">{card.statLabel}</span>
-                </div>
 
                 <a
                   href="#contacto"
