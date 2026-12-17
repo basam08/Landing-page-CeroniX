@@ -2,20 +2,21 @@
 
 import { motion } from "framer-motion";
 import SectionFade from "./SectionFade";
+import Reveal from "./Reveal";
 
 export default function Vision() {
   return (
-    <section className="relative bg-black py-24 md:py-32 overflow-hidden">
-      <SectionFade from="white" />
-      <div className="mx-auto max-w-7xl px-6 lg:px-10">
-        <div className="max-w-2xl mb-16">
+    <section className="relative bg-black pt-44 pb-24 md:pt-60 md:pb-32 overflow-hidden">
+      <SectionFade from="white" short />
+      <div className="relative z-10 mx-auto max-w-7xl px-6 lg:px-10">
+        <Reveal className="max-w-2xl mb-16">
           <p className="text-sm font-semibold tracking-wide text-white/50 mb-3">
             NUESTRA VISIÓN — RUMBO A 2030
           </p>
           <h2 className="text-4xl md:text-5xl font-extrabold tracking-tight text-balance text-white">
             No queremos limitarnos a desarrollar software para empresas.
           </h2>
-        </div>
+        </Reveal>
 
         <motion.div
           initial={{ opacity: 0, y: 20 }}
