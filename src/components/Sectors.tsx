@@ -1,130 +1,59 @@
 "use client";
 
-import Image from "next/image";
 import { motion } from "framer-motion";
-import { useTiltHover } from "@/hooks/useTiltHover";
 
+// Iconos en un lienzo de 24 x 24.
 const SECTORS = [
   {
-    id: "b2b",
-    title: "B2B / Consultoría",
-    subtitle: "Filtro corporativo + demostración automática",
-    desc: "El Filtro Cotizador asegura que solo califiques leads corporativos. El autoservicio de agendas permite que CFOs se reserven demostraciones sin email. Cada demanda está cualificada antes de tocarla.",
-    metric: "Solo hablas con leads ya cualificados",
-    cta: "Ver casos de consultoría",
-    image:
-      "https://images.unsplash.com/photo-1758448756084-c44d73014c07?fm=jpg&q=80&w=1200&auto=format&fit=crop",
+    title: "Clínicas y Negocios Locales",
+    line: "Citas automáticas 24/7 en tu calendario sin recepcionista.",
+    icon: "M7 2v2M17 2v2M3 8h18M5 4h14a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V6a2 2 0 012-2zM12 12v6M9 15h6",
   },
   {
-    id: "local",
-    title: "Servicios Locales",
-    subtitle: "Citas automáticas 24/7",
-    desc: "Clínicas, gimnasios, peluquerías: sin recepcionista. Tus clientes se reservan en tu calendario real desde la web. El sistema gestiona las reservas. Tú solo atiende. Crecimiento sin contratar.",
-    metric: "Agenda llena sin recepcionista",
-    cta: "Implementación para locales",
-    image:
-      "https://images.unsplash.com/photo-1758957646695-ec8bce3df462?fm=jpg&q=80&w=1200&auto=format&fit=crop",
+    title: "Inmobiliarias",
+    line: "Filtro automático de compradores y reserva de visitas.",
+    icon: "M3 11l9-8 9 8M5 10v10a1 1 0 001 1h12a1 1 0 001-1V10M10 21v-6h4v6",
   },
   {
-    id: "realestate",
-    title: "Real Estate",
-    subtitle: "Calificación de inversores automática",
-    desc: "El Filtro Cotizador cualifica inversores por presupuesto real. Los interesados se reservan visitas automáticamente. Gestión de múltiples propiedades desde un solo panel. Cierres más rápidos, menos ruido.",
-    metric: "Menos tiempo cualificando, más cerrando",
-    cta: "Solución para real estate",
-    image:
-      "https://images.unsplash.com/photo-1758448756207-54505680d130?fm=jpg&q=80&w=1200&auto=format&fit=crop",
+    title: "Consultoría B2B",
+    line: "Cualificación de leads y agendamiento directo de demos.",
+    icon: "M4 7h16a1 1 0 011 1v11a1 1 0 01-1 1H4a1 1 0 01-1-1V8a1 1 0 011-1zM9 7V5a1 1 0 011-1h4a1 1 0 011 1v2M3 13h18",
   },
   {
-    id: "empresarios",
-    title: "Empresarios",
-    subtitle: "Automatización y redes para tu marca personal",
-    desc: "Centraliza tu agenda, cualifica a quien te contacta y deja que el sistema filtre antes de que pierdas tiempo en reuniones que no van a ningún lado. Tu marca personal, trabajando sola.",
-    metric: "Menos tiempo filtrando, más tiempo cerrando",
-    cta: "Solución para empresarios",
-    image:
-      "https://images.unsplash.com/photo-1557426272-fc759fdf7a8d?fm=jpg&q=80&w=1200&auto=format&fit=crop",
-  },
-  {
-    id: "infoproductos",
-    title: "Infoproductos",
-    subtitle: "Embudos que venden mientras duermes",
-    desc: "Automatiza la captación de leads, el seguimiento post-lanzamiento y la atención a compradores de tus cursos o productos digitales, sin perseguir a nadie manualmente.",
-    metric: "Un embudo que trabaja 24/7 por ti",
-    cta: "Solución para infoproductos",
-    image:
-      "https://images.unsplash.com/photo-1588196749597-9ff075ee6b5b?fm=jpg&q=80&w=1200&auto=format&fit=crop",
+    title: "Marcas Personales e Infoproductos",
+    line: "Embudos de venta y edición constante para redes.",
+    icon: "M4 4h16l-6 8v7l-4 2v-9z",
   },
 ];
 
-function SectorCard({ s, index }: { s: (typeof SECTORS)[number]; index: number }) {
-  const tilt = useTiltHover();
-
-  return (
-    <motion.div
-      initial={{ opacity: 0, y: 24 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: "-60px" }}
-      transition={{ duration: 0.5, delay: index * 0.1 }}
-      onMouseMove={tilt.onMouseMove}
-      onMouseLeave={tilt.onMouseLeave}
-      style={tilt.style}
-      className="group relative h-[440px] rounded-3xl overflow-hidden border border-black/10 [transform-style:preserve-3d]"
-    >
-      <Image
-        src={s.image}
-        alt={s.title}
-        fill
-        sizes="(max-width: 768px) 100vw, 33vw"
-        className="object-cover grayscale transition-transform duration-500 group-hover:scale-105"
-      />
-      <div className="absolute inset-0 bg-gradient-to-t from-black via-black/70 to-black/30 group-hover:from-black group-hover:via-black/80 transition-colors duration-300" />
-      <div
-        className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300"
-        style={{ boxShadow: "inset 0 0 0 1px rgba(255,255,255,0.4)" }}
-      />
-
-      <div className="relative h-full flex flex-col justify-end p-8">
-        <p className="text-xs font-bold tracking-widest text-white/70 mb-2">
-          {s.title.toUpperCase()}
-        </p>
-        <h3 className="text-2xl font-bold mb-3 leading-snug text-white">{s.subtitle}</h3>
-        <p className="text-sm text-white/65 leading-relaxed mb-5 opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">
-          {s.desc}
-        </p>
-        <p className="text-lg font-bold text-white mb-4">{s.metric}</p>
-        <a
-          href="#contacto"
-          className="inline-flex items-center gap-2 text-sm font-semibold text-white hover:text-white/70 transition-colors w-fit"
-        >
-          {s.cta}
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
-            <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-          </svg>
-        </a>
-      </div>
-    </motion.div>
-  );
-}
-
 export default function Sectors() {
   return (
-    <section id="sectores" className="relative bg-white py-24 md:py-32">
-      <div className="mx-auto max-w-7xl px-6 lg:px-10">
-        <div className="max-w-2xl mb-16">
-          <p className="text-sm font-semibold tracking-wide text-black/50 mb-3">
-            ADAPTACIÓN POR SECTOR
-          </p>
-          <h2 className="text-4xl md:text-5xl font-extrabold tracking-tight text-balance text-black">
-            El mismo sistema. Distinta cualificación.
-          </h2>
-        </div>
+    <section id="sectores" className="relative bg-white py-16 md:py-24">
+      <div className="mx-auto max-w-6xl px-6 lg:px-10">
+        <h2 className="max-w-2xl mb-10 text-3xl md:text-4xl font-extrabold tracking-tight text-balance text-black">
+          Un sistema adaptable a tu negocio
+        </h2>
 
-        <div className="grid md:grid-cols-3 gap-6">
+        <ul className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
           {SECTORS.map((s, i) => (
-            <SectorCard key={s.id} s={s} index={i} />
+            <motion.li
+              key={s.title}
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: "-40px" }}
+              transition={{ duration: 0.5, delay: i * 0.08 }}
+              className="rounded-2xl border border-black/10 bg-black/[0.02] p-6"
+            >
+              <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-xl bg-black text-white">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d={s.icon} stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
+                </svg>
+              </div>
+              <p className="mb-1 font-bold text-black">{s.title}</p>
+              <p className="text-sm text-black/55 leading-relaxed">{s.line}</p>
+            </motion.li>
           ))}
-        </div>
+        </ul>
       </div>
     </section>
   );

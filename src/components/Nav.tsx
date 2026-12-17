@@ -1,15 +1,15 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { useEffect, useState } from "react";
 
 const LINKS = [
   { href: "/#sistema-de-crecimiento", label: "Sistema de Crecimiento" },
   { href: "/#redes-con-ia", label: "Redes con IA" },
-  { href: "/#numeros", label: "Resultados" },
   { href: "/#sectores", label: "Sectores" },
-  { href: "/#proyectos", label: "Proyectos" },
-  { href: "/#nuestro-equipo", label: "Nuestro equipo" },
+  { href: "/#clientes", label: "Clientes" },
+  { href: "/nosotros", label: "Nosotros" },
   { href: "/#faq", label: "FAQ" },
   { href: "/blog", label: "Blog" },
   { href: "/#contacto", label: "Contacto" },
@@ -32,7 +32,7 @@ export default function Nav() {
       }`}
     >
       <nav className="mx-auto max-w-7xl px-6 lg:px-10 flex items-center justify-between h-16 md:h-20">
-        <a href="/" className="flex items-center gap-2.5">
+        <Link href="/" className="flex items-center gap-2.5">
           <Image
             src="/logo-ceronix-black.png"
             alt="Ceronix"
@@ -41,26 +41,26 @@ export default function Nav() {
             className="drop-shadow-[0_1px_2px_rgba(0,0,0,0.15)]"
           />
           <span className="text-xl font-extrabold tracking-tight text-black">CERONIX</span>
-        </a>
+        </Link>
 
         <div className="hidden xl:flex items-center gap-5">
           {LINKS.map((l) => (
-            <a
+            <Link
               key={l.href}
               href={l.href}
               className="whitespace-nowrap text-sm text-black/60 hover:text-black transition-colors"
             >
               {l.label}
-            </a>
+            </Link>
           ))}
         </div>
 
-        <a
+        <Link
           href="/#contacto"
           className="hidden xl:inline-flex shrink-0 whitespace-nowrap items-center rounded-full bg-black px-5 py-2.5 text-sm font-semibold text-white hover:bg-black/80 transition-colors"
         >
           Cuéntanos tu caso
-        </a>
+        </Link>
 
         <button
           className="xl:hidden text-black"
@@ -80,22 +80,22 @@ export default function Nav() {
       {open && (
         <div className="xl:hidden max-h-[calc(100dvh-4rem)] overflow-y-auto bg-white border-t border-black/10 px-6 py-6 flex flex-col gap-5">
           {LINKS.map((l) => (
-            <a
+            <Link
               key={l.href}
               href={l.href}
               onClick={() => setOpen(false)}
               className="text-base text-black/80"
             >
               {l.label}
-            </a>
+            </Link>
           ))}
-          <a
+          <Link
             href="/#contacto"
             onClick={() => setOpen(false)}
             className="inline-flex items-center justify-center rounded-full bg-black px-5 py-3 text-sm font-semibold text-white"
           >
             Cuéntanos tu caso
-          </a>
+          </Link>
         </div>
       )}
     </header>

@@ -16,8 +16,9 @@ export default function FinalCta() {
   async function handleSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
 
+    // Sin ID de Formspree no se envía nada: mejor avisar que decir "Recibido".
     if (!FORMSPREE_ENDPOINT) {
-      setStatus("sent");
+      setStatus("error");
       return;
     }
 
@@ -78,7 +79,7 @@ export default function FinalCta() {
                 <rect x="3" y="5" width="18" height="16" rx="2" stroke="currentColor" strokeWidth="1.8" />
                 <path d="M3 9h18M8 3v4M16 3v4" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
               </svg>
-              Agenda una llamada
+              Agendar llamada
             </a>
             <a
               href="https://wa.me/34633772281"
@@ -86,7 +87,7 @@ export default function FinalCta() {
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2 rounded-full border border-black/20 hover:border-black px-6 py-3.5 text-sm font-semibold text-black transition-colors"
             >
-              Hablar por WhatsApp
+              Hablar por WhatsApp (+34 633 77 22 81)
             </a>
           </div>
 

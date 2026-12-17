@@ -5,20 +5,17 @@ import { motion, AnimatePresence } from "framer-motion";
 
 const FAQS = [
   {
-    q: "¿Quién es Basam El Sbeiai?",
-    a: "Basam El Sbeiai es el fundador y CEO de Ceronix. Con 18 años, está construyendo Ceronix desde cero mientras continúa sus estudios, combinando desarrollo de software, aplicaciones e inteligencia artificial. También ha creado Mentemprende, una aplicación educativa centrada en emprendimiento.",
-  },
-  {
-    q: "¿Qué es el Sistema de Crecimiento?",
+    q: "¿Qué incluye exactamente el Sistema de Crecimiento?",
     a: "Es la combinación de tres cosas: tu web (con reservas o ventas), automatización de tareas y atención al cliente, y redes sociales con vídeo editado con IA.",
   },
   {
-    q: "¿Qué otros servicios ofrecéis?",
-    a: "Chatbots, aplicaciones, bots de llamada con IA y redes con IA.",
-  },
-  {
+    // TODO: Basam debe confirmar las condiciones (permanencia y mantenimiento).
     q: "¿Cuánto tarda la implementación y hay permanencia?",
     a: "La primera versión está en torno a 2 semanas; el plazo puede variar según el proyecto. La duración y las condiciones se acuerdan en cada contrato y se explican antes de firmar.",
+  },
+  {
+    q: "¿Tengo que cambiar mis herramientas actuales?",
+    a: "No. Se conecta con tu WhatsApp, tu calendario, tu correo y tu CRM, sin migrar nada ni tocar lo que ya funciona.",
   },
 ];
 
@@ -87,13 +84,13 @@ function FaqItem({ f, index }: { f: (typeof FAQS)[number]; index: number }) {
 
 export default function Faq() {
   return (
-    <section id="faq" className="relative bg-white py-24 md:py-32">
+    <section id="faq" className="relative bg-white py-16 md:py-24">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
       />
       <div className="mx-auto max-w-4xl px-6 lg:px-10">
-        <div className="max-w-2xl mb-16">
+        <div className="max-w-2xl mb-10">
           <p className="text-sm font-semibold tracking-wide text-black/50 mb-3">
             PREGUNTAS FRECUENTES
           </p>

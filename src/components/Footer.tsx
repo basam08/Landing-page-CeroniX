@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import ParticleName from "./ParticleName";
 import SectionFade from "./SectionFade";
 
@@ -79,8 +80,8 @@ export default function Footer() {
         <div>
           <p className="text-sm font-bold tracking-wide text-white/80 mb-4">PRODUCTOS</p>
           <ul className="space-y-3 text-sm text-white/50">
-            <li><a href="/#sistema-de-crecimiento" className="hover:text-white transition-colors">Sistema de Crecimiento</a></li>
-            <li><a href="/#redes-con-ia" className="hover:text-white transition-colors">Redes con IA</a></li>
+            <li><Link href="/#sistema-de-crecimiento" className="hover:text-white transition-colors">Sistema de Crecimiento</Link></li>
+            <li><Link href="/#redes-con-ia" className="hover:text-white transition-colors">Redes con IA</Link></li>
             <li>
               <a
                 href="https://mentemprende.app"
@@ -91,15 +92,17 @@ export default function Footer() {
                 Mentemprende
               </a>
             </li>
+            <li><Link href="/nosotros" className="hover:text-white transition-colors">Nosotros</Link></li>
           </ul>
         </div>
 
         <div>
           <p className="text-sm font-bold tracking-wide text-white/80 mb-4">SECTORES</p>
           <ul className="space-y-3 text-sm text-white/50">
-            <li><a href="/#sectores" className="hover:text-white transition-colors">B2B / Consultoría</a></li>
-            <li><a href="/#sectores" className="hover:text-white transition-colors">Servicios Locales</a></li>
-            <li><a href="/#sectores" className="hover:text-white transition-colors">Real Estate</a></li>
+            <li><Link href="/#sectores" className="hover:text-white transition-colors">Clínicas y Negocios Locales</Link></li>
+            <li><Link href="/#sectores" className="hover:text-white transition-colors">Inmobiliarias</Link></li>
+            <li><Link href="/#sectores" className="hover:text-white transition-colors">Consultoría B2B</Link></li>
+            <li><Link href="/#sectores" className="hover:text-white transition-colors">Marcas Personales</Link></li>
           </ul>
         </div>
 
@@ -117,9 +120,9 @@ export default function Footer() {
               </a>
             </li>
             <li>
-              <a href="/#contacto" className="text-white hover:text-white/70 transition-colors">
+              <Link href="/#contacto" className="text-white hover:text-white/70 transition-colors">
                 Escríbenos →
-              </a>
+              </Link>
             </li>
           </ul>
         </div>

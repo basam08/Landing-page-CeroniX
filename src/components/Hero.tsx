@@ -7,28 +7,29 @@ export default function Hero() {
         <p className="text-sm md:text-base font-semibold tracking-wide text-black/50 mb-6 animate-fade-up">
           AI GROWTH AGENCY
         </p>
-        <h1 className="text-5xl md:text-7xl font-extrabold tracking-tight leading-[1.05] text-balance text-black animate-fade-up">
-          Menos tareas a mano.
-          <br />
-          Más tiempo para ti.
+        <h1 className="text-4xl md:text-6xl font-extrabold tracking-tight leading-[1.08] text-balance text-black animate-fade-up">
+          Automatizamos tus citas, respuestas por WhatsApp y vídeos para redes en 2 semanas.
         </h1>
-        <p className="mt-6 text-xl md:text-2xl text-black/60 font-medium animate-fade-up">
-          Creamos tu web, automatizamos respuestas y citas y editamos con IA los
-          vídeos para tus redes.
+        <p className="mt-6 text-lg md:text-2xl text-black/60 font-medium text-balance animate-fade-up">
+          Creamos tu web de captación, conectamos tu agenda y editamos tus vídeos
+          con IA para que dejes de perder tiempo en tareas manuales.
+        </p>
+        <p className="mt-3 text-xs text-black/45 animate-fade-up">
+          El plazo puede variar según el proyecto.
         </p>
 
         <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4 animate-fade-up">
           <a
-            href="#sistema-de-crecimiento"
+            href="#contacto"
             className="inline-flex items-center justify-center rounded-full bg-black hover:bg-black/80 px-7 py-3.5 text-base font-semibold text-white transition-colors"
           >
-            Ver cómo funciona
+            Cuéntanos tu caso
           </a>
           <a
-            href="#contacto"
+            href="#sistema-de-crecimiento"
             className="inline-flex items-center justify-center rounded-full border border-black/20 hover:border-black px-7 py-3.5 text-base font-semibold text-black transition-colors"
           >
-            Cuéntanos tu caso
+            Ver cómo funciona
           </a>
         </div>
       </div>
