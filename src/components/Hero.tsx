@@ -5,7 +5,7 @@ const TITLE = "¿Tu negocio te da la vida o te la está quitando?".split(" ");
 export default function Hero() {
   return (
     <section className="relative min-h-[90vh] flex flex-col items-center justify-center overflow-hidden bg-white pt-24 pb-24">
-      <div className="relative z-20 mx-auto max-w-4xl px-6 lg:px-10 text-center">
+      <div className="relative z-20 mx-auto max-w-5xl px-6 lg:px-10 text-center">
         <p className="text-sm md:text-base font-semibold tracking-wide text-black/50 mb-6 animate-fade-up">
           AI GROWTH AGENCY
         </p>
@@ -15,11 +15,12 @@ export default function Hero() {
               <span className="word-in" style={{ animationDelay: `${0.15 + i * 0.09}s` }}>
                 {word}
               </span>{" "}
+              {word === "vida" && <br className="hidden lg:block" />}
             </span>
           ))}
         </h1>
         <p
-          className="mt-6 text-lg md:text-2xl text-black/60 font-medium text-balance animate-fade-up"
+          className="mx-auto mt-6 max-w-3xl text-lg md:text-2xl text-black/60 font-medium text-balance animate-fade-up"
           style={{ animationDelay: "1.1s" }}
         >
           Automatizamos tus citas, respuestas por WhatsApp y vídeos para redes en
