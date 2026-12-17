@@ -92,7 +92,7 @@ export default function Footer() {
                 Mentemprende
               </a>
             </li>
-            <li><Link href="/nosotros" className="hover:text-white transition-colors">Nosotros</Link></li>
+            <li><Link href="/#nuestro-equipo" className="hover:text-white transition-colors">Nuestro equipo</Link></li>
           </ul>
         </div>
 

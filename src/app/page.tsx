@@ -6,13 +6,16 @@ import System from "@/components/System";
 import Sectors from "@/components/Sectors";
 import Testimonials from "@/components/Testimonials";
 import Founder from "@/components/Founder";
+import Vision from "@/components/Vision";
+import Projects from "@/components/Projects";
+import MotionProvider from "@/components/MotionProvider";
 import Faq from "@/components/Faq";
 import FinalCta from "@/components/FinalCta";
 import Footer from "@/components/Footer";
 
 export default function Home() {
   return (
-    <>
+    <MotionProvider>
       <Nav />
       <main>
         <Hero />
@@ -24,12 +27,14 @@ export default function Home() {
         <GrowthOverview />
         <System />
         <Sectors />
+        <Projects />
         <Testimonials />
         <Founder />
+        <Vision />
         <Faq />
         <FinalCta />
       </main>
       <Footer />
-    </>
+    </MotionProvider>
   );
 }
