@@ -40,14 +40,14 @@ function Wire({ active }: { active: boolean }) {
           <>
             <motion.span
               className="absolute left-1/2 h-3 w-3 -translate-x-1/2 rounded-full bg-white shadow-[0_0_18px_6px_rgba(255,255,255,0.6)] lg:hidden"
-              initial={{ top: "0%" }}
-              animate={{ top: "100%" }}
+              initial={{ top: "0%", opacity: 0 }}
+              animate={{ top: "100%", opacity: [0, 1, 1, 0] }}
               transition={{ duration: 0.9, ease: "easeInOut" }}
             />
             <motion.span
               className="absolute top-1/2 hidden h-3 w-3 -translate-y-1/2 rounded-full bg-white shadow-[0_0_18px_6px_rgba(255,255,255,0.6)] lg:block"
-              initial={{ left: "0%" }}
-              animate={{ left: "100%" }}
+              initial={{ left: "0%", opacity: 0 }}
+              animate={{ left: "100%", opacity: [0, 1, 1, 0] }}
               transition={{ duration: 0.9, ease: "easeInOut" }}
             />
           </>
