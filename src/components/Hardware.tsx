@@ -116,7 +116,7 @@ export default function Hardware() {
               <Terminal step={step} />
             </div>
             <Wire active={step >= 4} />
-            <div className="mx-auto w-full max-w-sm">
+            <div className="mx-auto -mt-24 w-full max-w-sm lg:mt-0">
               <CashRegister step={step} />
             </div>
           </div>
