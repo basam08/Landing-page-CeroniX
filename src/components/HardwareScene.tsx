@@ -20,15 +20,6 @@ function Contactless({ x, y, color }: { x: number; y: number; color: string }) {
   );
 }
 
-function Finger({ d, width }: { d: string; width: number }) {
-  return (
-    <g fill="none" strokeLinecap="round">
-      <path d={d} stroke={SKIN_LINE} strokeWidth={width + 3} />
-      <path d={d} stroke={SKIN} strokeWidth={width} />
-    </g>
-  );
-}
-
 function HandWithCard({ step }: { step: number }) {
   const touching = step === 1 || step === 2;
   const waiting = step === 0;
@@ -46,16 +37,19 @@ function HandWithCard({ step }: { step: number }) {
       {/* Manga y puño */}
       <path d="M186 -330H282L246 30H172Z" fill="#262626" stroke="#525252" strokeWidth="2" />
       <rect x="168" y="24" width="84" height="22" rx="6" fill="#fafafa" />
-      {/* Palma */}
+      {/* Yemas que asoman por detrás de la tarjeta */}
+      {[118, 138, 158].map((y) => (
+        <rect key={y} x={80 + (y - 118) / 8} y={y} width="42" height="18" rx="9" fill={SKIN} stroke={SKIN_LINE} strokeWidth="1.5" />
+      ))}
+      {/* Dorso de la mano, de la muñeca a la tarjeta */}
       <path
-        d="M174 44C150 54 134 70 132 96L196 112C228 110 246 84 246 44Z"
+        d="M178 44C160 54 132 64 118 90C108 110 110 130 120 142L204 132C232 120 248 90 244 44Z"
         fill={SKIN}
         stroke={SKIN_LINE}
         strokeWidth="1.5"
+        strokeLinejoin="round"
       />
-      {/* Dedos por detrás de la tarjeta */}
-      <Finger d="M160 72Q108 88 104 140" width={24} />
-      <Finger d="M182 84Q146 106 140 168" width={24} />
+      <path d="M134 98C146 82 166 74 190 72" stroke={SKIN_LINE} strokeWidth="1.5" fill="none" strokeLinecap="round" />
 
       {/* Tarjeta */}
       <g transform="rotate(-7 160 148)">
@@ -69,8 +63,14 @@ function HandWithCard({ step }: { step: number }) {
       </g>
 
       {/* Pulgar por delante */}
-      <Finger d="M226 76Q224 120 186 132" width={30} />
-      <path d="M192 124q-12 3-13 11" stroke={SKIN_LINE} strokeWidth="1.5" fill="none" strokeLinecap="round" />
+      <path
+        d="M243 56C250 94 236 122 208 134C196 139 186 148 175 143C164 137 167 123 178 118C192 111 204 102 208 84C212 68 224 52 243 56Z"
+        fill={SKIN}
+        stroke={SKIN_LINE}
+        strokeWidth="1.5"
+        strokeLinejoin="round"
+      />
+      <path d="M177 124c-6 2-8 9-4 13 5 3 11 0 13-5z" fill="#f6f3ef" stroke={SKIN_LINE} strokeWidth="1" />
     </motion.g>
   );
 }
