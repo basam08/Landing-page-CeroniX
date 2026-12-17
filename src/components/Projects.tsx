@@ -3,23 +3,22 @@
 import Image from "next/image";
 import { motion } from "framer-motion";
 import { useTiltHover } from "@/hooks/useTiltHover";
-import SectionFade from "./SectionFade";
+import Reveal from "./Reveal";
 
 export default function Projects() {
   const tilt = useTiltHover();
 
   return (
     <section id="proyectos" className="relative bg-white py-24 md:py-32">
-      <SectionFade from="black" />
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
-        <div className="max-w-2xl mb-16">
+        <Reveal className="max-w-2xl mb-16">
           <p className="text-sm font-semibold tracking-wide text-black/50 mb-3">
             NUESTROS PROYECTOS
           </p>
           <h2 className="text-4xl md:text-5xl font-extrabold tracking-tight text-balance text-black">
             El ecosistema no para de crecer.
           </h2>
-        </div>
+        </Reveal>
 
         <motion.div
           initial={{ opacity: 0, y: 24 }}

@@ -8,8 +8,7 @@ Ceronix adapta el sistema a clínicas y negocios locales (citas automáticas 24/
 
 ## Páginas principales
 
-- [Home](https://ceronix.es/): Presentación del Sistema de Crecimiento, Redes con IA, sectores y clientes de Ceronix.
-- [Nosotros](https://ceronix.es/nosotros): Visión 2030 y Mentemprende.
+- [Home](https://ceronix.es/): Presentación del Sistema de Crecimiento, Redes con IA, sectores, Mentemprende, clientes, fundador y visión 2030 de Ceronix.
 - [Blog](https://ceronix.es/blog): Guías prácticas sobre automatización B2B, cualificación de leads y el Sistema de Crecimiento.
 
 ## Contacto

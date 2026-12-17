@@ -54,7 +54,33 @@ body {
 }
 
 .animate-fade-up {
-  animation: fade-up 0.7s ease forwards;
+  animation: fade-up 0.7s ease both;
+}
+
+/* El título de la portada entra palabra a palabra */
+@keyframes word-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.6em);
+    filter: blur(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+
+.word-in {
+  display: inline-block;
+  animation: word-in 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-up,
+  .word-in {
+    animation: none;
+  }
 }
 
 @keyframes pulse-soft {
