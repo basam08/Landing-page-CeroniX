@@ -1,10 +1,8 @@
 "use client";
 
-import dynamic from "next/dynamic";
 import { useState, type FormEvent } from "react";
 import SceneCanvas from "./three/SceneCanvas";
-
-const FloatingParticles = dynamic(() => import("./three/FloatingParticles"), { ssr: false });
+import FloatingParticles from "./three/FloatingParticles";
 
 const FORMSPREE_ENDPOINT = process.env.NEXT_PUBLIC_FORMSPREE_ID
   ? `https://formspree.io/f/${process.env.NEXT_PUBLIC_FORMSPREE_ID}`
@@ -15,30 +13,24 @@ export default function FinalCta() {
 
   async function handleSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
-
-    // Sin ID de Formspree no se envía nada: mejor avisar que decir "Recibido".
-    if (!FORMSPREE_ENDPOINT) {
-      setStatus("error");
-      return;
-    }
-
     setStatus("sending");
     const form = e.currentTarget;
     const data = new FormData(form);
+    const send = (url: string) =>
+      fetch(url, { method: "POST", body: data, headers: { Accept: "application/json" } })
+        .then((res) => res.ok)
+        .catch(() => false);
 
-    try {
-      const res = await fetch(FORMSPREE_ENDPOINT, {
-        method: "POST",
-        body: data,
-        headers: { Accept: "application/json" },
-      });
-      if (res.ok) {
-        setStatus("sent");
-        form.reset();
-      } else {
-        setStatus("error");
-      }
-    } catch {
+    // Se guarda en el CRM y se avisa por correo (Formspree). Basta con que llegue
+    // por una de las dos vías; si fallan ambas se muestra el error, nunca "Recibido".
+    const results = await Promise.all([
+      send("/api/diagnostico"),
+      FORMSPREE_ENDPOINT ? send(FORMSPREE_ENDPOINT) : false,
+    ]);
+    if (results.some(Boolean)) {
+      setStatus("sent");
+      form.reset();
+    } else {
       setStatus("error");
     }
   }
@@ -105,6 +97,8 @@ export default function FinalCta() {
             </div>
           ) : (
             <form onSubmit={handleSubmit} className="space-y-5">
+              {/* Campo trampa contra robots: las personas no lo ven */}
+              <input type="text" name="_gotcha" tabIndex={-1} autoComplete="off" aria-hidden="true" className="hidden" />
               <div>
                 <label htmlFor="email" className="block text-sm font-medium text-black/70 mb-2">
                   Email

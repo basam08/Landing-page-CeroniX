@@ -3,6 +3,10 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   devIndicators: false,
   poweredByHeader: false,
+  async redirects() {
+    // El panel antiguo vivía en /panel-ceronix
+    return [{ source: "/panel-ceronix/:path*", destination: "/admin", permanent: false }];
+  },
   async headers() {
     return [
       {

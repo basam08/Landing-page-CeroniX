@@ -1,7 +1,15 @@
-import NextAuth from "next-auth";
+import NextAuth, { CredentialsSignin } from "next-auth";
 import Credentials from "next-auth/providers/credentials";
 import bcrypt from "bcryptjs";
-import { sql } from "@/lib/db";
+import { db } from "@/lib/prisma";
+import { allowAttempt, clearAttempts, clientIp } from "@/lib/rate-limit";
+
+export class TooManyAttempts extends CredentialsSignin {
+  code = "too_many_attempts";
+}
+
+// Se compara contra este hash cuando el email no existe, para tardar lo mismo
+const DUMMY_HASH = "$2b$12$rbA8UqwvQASfWicim2S1UekCdoXShXoZozdiBKkh6CbYmUiDokm1y";
 
 export const { handlers, auth, signIn, signOut } = NextAuth({
   providers: [
@@ -10,28 +18,26 @@ export const { handlers, auth, signIn, signOut } = NextAuth({
         email: {},
         password: {},
       },
-      authorize: async (credentials) => {
+      // El límite de intentos vive aquí para que también cubra /api/auth/callback
+      authorize: async (credentials, request) => {
         const email = credentials?.email as string | undefined;
         const password = credentials?.password as string | undefined;
         if (!email || !password) return null;
 
-        const rows = await sql`
-          SELECT id, email, password_hash FROM admin_user WHERE email = ${email} LIMIT 1
-        `;
-        const user = rows[0] as
-          | { id: number; email: string; password_hash: string }
-          | undefined;
-        if (!user) return null;
+        const ip = clientIp(request.headers);
+        if (!(await allowAttempt(ip))) throw new TooManyAttempts();
 
-        const valid = await bcrypt.compare(password, user.password_hash);
-        if (!valid) return null;
+        const user = await db().adminUser.findUnique({ where: { email } });
+        const valid = await bcrypt.compare(password, user?.passwordHash ?? DUMMY_HASH);
+        if (!user || !valid) return null;
 
+        await clearAttempts(ip);
         return { id: String(user.id), email: user.email };
       },
     }),
   ],
   pages: {
-    signIn: "/panel-ceronix/login",
+    signIn: "/admin/login",
   },
   session: { strategy: "jwt" },
   trustHost: true,

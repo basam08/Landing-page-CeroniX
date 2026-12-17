@@ -5,7 +5,7 @@ export default function robots(): MetadataRoute.Robots {
     rules: {
       userAgent: "*",
       allow: "/",
-      disallow: "/panel-ceronix",
+      disallow: ["/admin", "/api/"],
     },
     sitemap: "https://ceronix.es/sitemap.xml",
   };

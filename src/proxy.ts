@@ -3,14 +3,14 @@ import { auth } from "@/auth";
 
 export default auth((req) => {
   const { pathname } = req.nextUrl;
-  const isLoginRoute = pathname === "/panel-ceronix/login";
+  if (pathname === "/admin/login" || req.auth) return;
 
-  if (!isLoginRoute && !req.auth) {
-    const loginUrl = new URL("/panel-ceronix/login", req.nextUrl.origin);
-    return NextResponse.redirect(loginUrl);
+  if (pathname.startsWith("/api/")) {
+    return NextResponse.json({ error: "No autorizado" }, { status: 401 });
   }
+  return NextResponse.redirect(new URL("/admin/login", req.nextUrl.origin));
 });
 
 export const config = {
-  matcher: ["/panel-ceronix/:path*"],
+  matcher: ["/admin/:path*", "/api/admin/:path*"],
 };

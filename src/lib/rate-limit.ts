@@ -1,25 +1,27 @@
-import { sql } from "@/lib/db";
+import { db } from "@/lib/prisma";
 
 const WINDOW_MINUTES = 15;
 const MAX_ATTEMPTS = 5;
 
-export async function isRateLimited(ip: string): Promise<boolean> {
-  const rows = await sql`
-    SELECT count(*)::int AS count
-    FROM login_attempts
-    WHERE ip = ${ip}
-      AND created_at > now() - make_interval(mins => ${WINDOW_MINUTES})
-  `;
-  const count = (rows[0] as { count: number } | undefined)?.count ?? 0;
-  return count >= MAX_ATTEMPTS;
-}
-
-export async function recordFailedAttempt(ip: string): Promise<void> {
-  await sql`INSERT INTO login_attempts (ip) VALUES (${ip})`;
-  // limpieza silenciosa de intentos antiguos, no bloqueante para el usuario
-  await sql`DELETE FROM login_attempts WHERE created_at < now() - interval '1 day'`;
+/**
+ * Apunta el intento ANTES de comprobar la contraseña y devuelve false si ya van
+ * demasiados. Así no se puede saltar lanzando muchos intentos a la vez.
+ */
+export async function allowAttempt(ip: string): Promise<boolean> {
+  const now = Date.now();
+  await db().loginAttempt.create({ data: { ip } });
+  const count = await db().loginAttempt.count({
+    where: { ip, createdAt: { gt: new Date(now - WINDOW_MINUTES * 60_000) } },
+  });
+  // limpieza de intentos antiguos
+  await db().loginAttempt.deleteMany({ where: { createdAt: { lt: new Date(now - 86_400_000) } } });
+  return count <= MAX_ATTEMPTS;
 }
 
 export async function clearAttempts(ip: string): Promise<void> {
-  await sql`DELETE FROM login_attempts WHERE ip = ${ip}`;
+  await db().loginAttempt.deleteMany({ where: { ip } });
 }
+
+/** IP del visitante. En Vercel estas cabeceras las pone la propia plataforma. */
+export const clientIp = (headers: Headers) =>
+  headers.get("x-forwarded-for")?.split(",")[0]?.trim() || headers.get("x-real-ip") || "local";

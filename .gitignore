@@ -34,6 +34,10 @@ yarn-error.log*
 .env*
 !.env.local.example
 
+# cliente de Prisma generado y base de datos de prueba
+/src/generated/
+/.local-db/
+
 # vercel
 .vercel
 
@@ -41,3 +45,6 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 .neon
+
+# lo genera "next dev"
+/AGENTS.md
