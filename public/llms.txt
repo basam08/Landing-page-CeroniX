@@ -2,6 +2,8 @@
 
 > Sistema de crecimiento para negocios: web con reservas o ventas (Web Hub), automatización de respuestas, citas y tareas repetidas (Motor de Crecimiento) y redes sociales con vídeo editado con IA. La primera versión está en torno a 2 semanas; el plazo puede variar según el proyecto.
 
+Próximamente: el pago con tarjeta y la caja conectados con la web y la agenda en un solo sistema.
+
 En Redes con IA el cliente graba, Ceronix edita con IA y el cliente revisa y publica. No se prometen cifras de alcance ni de ventas.
 
 Ceronix adapta el sistema a clínicas y negocios locales (citas automáticas 24/7 en el calendario), inmobiliarias (filtro de compradores y reserva de visitas), consultoría B2B (cualificación de leads y agendado de demos) y marcas personales e infoproductos (embudos de venta y edición para redes).
