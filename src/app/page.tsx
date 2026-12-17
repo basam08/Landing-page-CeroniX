@@ -2,7 +2,7 @@ import Nav from "@/components/Nav";
 import Hero from "@/components/Hero";
 import ContrastRings from "@/components/ContrastRings";
 import GrowthOverview from "@/components/GrowthOverview";
-import SocialAI from "@/components/SocialAI";
+import System from "@/components/System";
 import Sectors from "@/components/Sectors";
 import Testimonials from "@/components/Testimonials";
 import Founder from "@/components/Founder";
@@ -22,7 +22,7 @@ export default function Home() {
           text="Cada anillo representa una capa del sistema: Web Hub, Motor de Crecimiento y Arranque en 2 semanas. Cada una se apoya en las otras dos."
         />
         <GrowthOverview />
-        <SocialAI />
+        <System />
         <Sectors />
         <Testimonials />
         <Founder />
