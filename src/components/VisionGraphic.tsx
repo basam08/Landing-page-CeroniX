@@ -10,8 +10,8 @@ const PATH = "M 40 420 C 150 420, 120 300, 200 262 S 310 150, 340 64";
 
 const STEPS = [
   { x: 40, y: 420, delay: 0.2, tag: "HOY", text: "Automatización con IA para negocios", place: "below" as const },
-  { x: 200, y: 262, delay: 1.0, tag: "LO SIGUIENTE", text: "Pago con tarjeta y caja en un solo sistema", place: "left" as const },
-  { x: 340, y: 64, delay: 1.8, tag: "RUMBO A 2030", text: "Productos propios y ciberseguridad", place: "left" as const },
+  { x: 200, y: 262, delay: 1.0, tag: "LO SIGUIENTE", text: "Llenar los huecos vacíos de tu agenda", place: "left" as const },
+  { x: 340, y: 64, delay: 1.8, tag: "RUMBO A 2030", text: "Licencia Ceronix para cada local", place: "left" as const },
 ];
 
 const W = 400;
@@ -98,13 +98,17 @@ export default function VisionGraphic() {
                     </circle>
                   )}
                   <circle cx={s.x} cy={s.y} r="30" fill="#000" stroke="#ffffff" strokeWidth="2" />
-                  {/* Escudo */}
+                  {/* Agenda con el hueco ya lleno */}
                   <path
-                    d={`M ${s.x} ${s.y - 15} L ${s.x + 12} ${s.y - 10} L ${s.x + 12} ${s.y + 1} C ${s.x + 12} ${s.y + 9}, ${s.x + 6} ${s.y + 14}, ${s.x} ${s.y + 17} C ${s.x - 6} ${s.y + 14}, ${s.x - 12} ${s.y + 9}, ${s.x - 12} ${s.y + 1} L ${s.x - 12} ${s.y - 10} Z`}
-                    fill="#ffffff"
+                    d={`M ${s.x - 6} ${s.y - 16} V ${s.y - 9} M ${s.x + 6} ${s.y - 16} V ${s.y - 9}`}
+                    stroke="#ffffff"
+                    strokeWidth="3"
+                    strokeLinecap="round"
                   />
+                  <rect x={s.x - 14} y={s.y - 12} width="28" height="26" rx="5" fill="#ffffff" />
+                  <path d={`M ${s.x - 14} ${s.y - 4} H ${s.x + 14}`} stroke="#000" strokeWidth="2" />
                   <path
-                    d={`M ${s.x - 5} ${s.y + 1} L ${s.x - 1} ${s.y + 5} L ${s.x + 6} ${s.y - 4}`}
+                    d={`M ${s.x - 6} ${s.y + 5} L ${s.x - 2} ${s.y + 9} L ${s.x + 6} ${s.y}`}
                     fill="none"
                     stroke="#000"
                     strokeWidth="2.5"

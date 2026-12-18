@@ -35,10 +35,15 @@ export default function Vision() {
             crecimiento.
           </p>
           <p>
-            A largo plazo, queremos desarrollar nuestras propias
-            tecnologías y productos, incluyendo soluciones avanzadas de
-            ciberseguridad capaces de proteger empresas y usuarios frente
-            a las amenazas digitales.
+            Empezamos por los negocios que trabajan con cita. Un hueco
+            vacío en la agenda es tiempo que no vuelve, y queremos
+            ayudarles a llenarlo y a ver cada mes, con sus propios datos,
+            qué ha cambiado.
+          </p>
+          <p>
+            A largo plazo, queremos que todo eso sea un sistema propio, la
+            Licencia Ceronix: cada local tendrá el suyo, y sus datos
+            seguirán siendo suyos.
           </p>
         </motion.div>
         </div>
