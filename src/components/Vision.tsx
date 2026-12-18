@@ -3,12 +3,14 @@
 import { motion } from "framer-motion";
 import SectionFade from "./SectionFade";
 import Reveal from "./Reveal";
+import VisionGraphic from "./VisionGraphic";
 
 export default function Vision() {
   return (
     <section className="relative bg-black pt-44 pb-24 md:pt-60 md:pb-32 overflow-hidden">
       <SectionFade from="white" short />
-      <div className="relative z-10 mx-auto max-w-7xl px-6 lg:px-10">
+      <div className="relative z-10 mx-auto grid max-w-7xl items-center gap-16 px-6 lg:grid-cols-[1.1fr_1fr] lg:px-10">
+        <div>
         <Reveal className="max-w-2xl mb-16">
           <p className="text-sm font-semibold tracking-wide text-white/50 mb-3">
             NUESTRA VISIÓN — RUMBO A 2030
@@ -39,6 +41,8 @@ export default function Vision() {
             a las amenazas digitales.
           </p>
         </motion.div>
+        </div>
+        <VisionGraphic />
       </div>
     </section>
   );
