@@ -1,6 +1,5 @@
 "use client";
 
-import Link from "next/link";
 import { motion } from "framer-motion";
 import SectionFade from "./SectionFade";
 import Reveal from "./Reveal";
@@ -38,11 +37,6 @@ export default function Vision() {
             tecnologías y productos, incluyendo soluciones avanzadas de
             ciberseguridad capaces de proteger empresas y usuarios frente
             a las amenazas digitales.
-          </p>
-          <p>
-            <Link href="/vision" className="font-semibold text-white underline underline-offset-4 hover:text-white/80">
-              Ver la hoja de ruta
-            </Link>
           </p>
         </motion.div>
       </div>

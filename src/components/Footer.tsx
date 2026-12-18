@@ -93,7 +93,6 @@ export default function Footer() {
               </a>
             </li>
             <li><Link href="/#nuestro-equipo" className="hover:text-white transition-colors">Nuestro equipo</Link></li>
-            <li><Link href="/vision" className="hover:text-white transition-colors">Hoja de ruta</Link></li>
           </ul>
         </div>
 

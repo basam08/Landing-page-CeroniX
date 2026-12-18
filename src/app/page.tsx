@@ -3,6 +3,7 @@ import Hero from "@/components/Hero";
 import ContrastRings from "@/components/ContrastRings";
 import GrowthOverview from "@/components/GrowthOverview";
 import System from "@/components/System";
+import Hardware from "@/components/Hardware";
 import Guarantee from "@/components/Guarantee";
 import DemoChat from "@/components/DemoChat";
 import Confianza from "@/components/Confianza";
@@ -30,6 +31,7 @@ export default function Home() {
         <GrowthOverview />
         <DemoChat />
         <System />
+        <Hardware />
         <Guarantee />
         <Sectors />
         <Projects />
