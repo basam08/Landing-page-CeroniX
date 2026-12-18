@@ -93,12 +93,14 @@ export default function Footer() {
               </a>
             </li>
             <li><Link href="/#nuestro-equipo" className="hover:text-white transition-colors">Nuestro equipo</Link></li>
+            <li><Link href="/vision" className="hover:text-white transition-colors">Hoja de ruta</Link></li>
           </ul>
         </div>
 
         <div>
           <p className="text-sm font-bold tracking-wide text-white/80 mb-4">SECTORES</p>
           <ul className="space-y-3 text-sm text-white/50">
+            <li><Link href="/#sectores" className="hover:text-white transition-colors">Peluquerías y Belleza</Link></li>
             <li><Link href="/#sectores" className="hover:text-white transition-colors">Clínicas y Negocios Locales</Link></li>
             <li><Link href="/#sectores" className="hover:text-white transition-colors">Inmobiliarias</Link></li>
             <li><Link href="/#sectores" className="hover:text-white transition-colors">Consultoría B2B</Link></li>

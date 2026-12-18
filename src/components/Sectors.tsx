@@ -19,7 +19,7 @@ const SECTORS = [
     id: "local",
     title: "Servicios Locales",
     subtitle: "Citas automáticas 24/7",
-    desc: "Clínicas, gimnasios, peluquerías: sin recepcionista. Tus clientes se reservan en tu calendario real desde la web. El sistema gestiona las reservas. Tú solo atiende. Crecimiento sin contratar.",
+    desc: "Clínicas, gimnasios y centros de servicios: sin recepcionista. Tus clientes se reservan en tu calendario real desde la web. El sistema gestiona las reservas. Tú solo atiende. Crecimiento sin contratar.",
     metric: "Agenda llena sin recepcionista",
     cta: "Implementación para locales",
     image: "/sectores/local.jpg",
@@ -103,6 +103,68 @@ function SectorCard({ s, index }: { s: (typeof SECTORS)[number]; index: number }
   );
 }
 
+// B1: sector principal. Sin foto (no hay una con derechos): una agenda dibujada que se llena.
+const SLOTS = ["10:00", "11:30", "13:00", "16:30", "18:00", "19:30"];
+
+function FeaturedSector() {
+  return (
+    <motion.div
+      initial={{ opacity: 0, y: 48 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, margin: "-60px" }}
+      transition={{ duration: 0.7, ease: [0.2, 0.7, 0.2, 1] }}
+      className="mb-6 grid overflow-hidden rounded-3xl bg-black text-white lg:grid-cols-2"
+    >
+      <div className="flex flex-col justify-end p-8 md:p-10">
+        <p className="mb-4 w-fit rounded-full border border-white/30 px-3 py-1 text-xs font-bold tracking-widest text-white/80">
+          SECTOR PRINCIPAL
+        </p>
+        <p className="mb-2 text-xs font-bold tracking-widest text-white/60">PELUQUERÍAS Y BELLEZA</p>
+        <h3 className="mb-3 text-3xl font-bold leading-snug">Reservas online en tu agenda real</h3>
+        <p className="mb-5 max-w-lg text-sm leading-relaxed text-white/65">
+          Tus clientas reservan desde la web o por WhatsApp a cualquier hora, y la cita entra en tu calendario. Tú te
+          dedicas a atender.
+        </p>
+        <p className="mb-5 text-lg font-bold">Menos tiempo al teléfono, más tiempo con tus clientas</p>
+        <a href="#contacto" className="inline-flex w-fit items-center gap-2 text-sm font-semibold hover:text-white/70">
+          Quiero esto para mi salón
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+          </svg>
+        </a>
+      </div>
+      <div className="relative p-8 md:p-10" aria-hidden="true">
+        <div className="rounded-2xl border border-white/10 bg-white/5 p-5">
+          <p className="mb-4 text-xs font-bold tracking-widest text-white/50">AGENDA · HOY</p>
+          <motion.ul
+            initial="hidden"
+            whileInView="show"
+            viewport={{ once: true, margin: "-60px" }}
+            variants={{ hidden: {}, show: { transition: { staggerChildren: 0.35, delayChildren: 0.4 } } }}
+            className="space-y-2.5"
+          >
+            {SLOTS.map((t, i) => (
+              <li key={t} className="flex items-center gap-4">
+                <span className="w-12 text-sm tabular-nums text-white/45">{t}</span>
+                <span className="relative h-9 flex-1 overflow-hidden rounded-lg border border-dashed border-white/15">
+                  <motion.span
+                    variants={{ hidden: { scaleX: 0, opacity: 0 }, show: { scaleX: 1, opacity: 1 } }}
+                    transition={{ duration: 0.5, ease: [0.2, 0.7, 0.2, 1] }}
+                    style={{ originX: 0 }}
+                    className={`absolute inset-0 flex items-center px-3 text-xs font-semibold ${i % 3 === 1 ? "bg-white/15 text-white/70" : "bg-white text-black"}`}
+                  >
+                    {i % 3 === 1 ? "Reservada por WhatsApp" : "Reservada desde la web"}
+                  </motion.span>
+                </span>
+              </li>
+            ))}
+          </motion.ul>
+        </div>
+      </div>
+    </motion.div>
+  );
+}
+
 export default function Sectors() {
   return (
     <section id="sectores" className="relative bg-white py-24 md:py-32">
@@ -115,6 +177,8 @@ export default function Sectors() {
             El mismo sistema. Distinta cualificación.
           </h2>
         </Reveal>
+
+        <FeaturedSector />
 
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {SECTORS.map((s, i) => (

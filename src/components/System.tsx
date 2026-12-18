@@ -52,7 +52,8 @@ const BLOCKS: Block[] = [
   {
     // El enlace «Redes con IA» del menú y del pie llega aquí
     id: "redes-con-ia",
-    eyebrow: "CAPA 2 · MOTOR DE CRECIMIENTO",
+    // B1: extra para clientes que ya trabajan con nosotros, sin protagonismo
+    eyebrow: "EXTRA · PARA CLIENTES DEL SISTEMA",
     title: "Redes con IA",
     desc: "Redes sociales al día sin que te quiten tiempo.",
     points: [

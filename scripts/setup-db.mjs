@@ -107,6 +107,18 @@ async function main() {
     ON CONFLICT (id) DO NOTHING
   `;
 
+  // Uso diario del chat de prueba: solo contadores, sin mensajes ni IP en claro.
+  await sql`
+    CREATE TABLE IF NOT EXISTS demo_chat_uso (
+      dia DATE NOT NULL,
+      clave TEXT NOT NULL,
+      mensajes INT NOT NULL DEFAULT 0,
+      tokens_in INT NOT NULL DEFAULT 0,
+      tokens_out INT NOT NULL DEFAULT 0,
+      PRIMARY KEY (dia, clave)
+    )
+  `;
+
   console.log("Tablas listas.\n");
 
   const [argEmail, argPassword] = process.argv.slice(2);

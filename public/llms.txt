@@ -2,15 +2,16 @@
 
 > Sistema de crecimiento para negocios: web con reservas o ventas (Web Hub), automatización de respuestas, citas y tareas repetidas (Motor de Crecimiento) y redes sociales con vídeo editado con IA. La primera versión está en torno a 2 semanas; el plazo puede variar según el proyecto.
 
-Próximamente: el pago con tarjeta y la caja conectados con la web y la agenda en un solo sistema.
+En la hoja de ruta (https://ceronix.es/vision): el pago con tarjeta y la caja conectados con la web y la agenda en un solo sistema. Aún no está disponible.
 
-En Redes con IA el cliente graba, Ceronix edita con IA y el cliente revisa y publica. No se prometen cifras de alcance ni de ventas.
+Redes con IA es un extra para clientes del sistema: el cliente graba, Ceronix edita con IA y el cliente revisa y publica. No se prometen cifras de alcance ni de ventas.
 
-Ceronix adapta el sistema a clínicas y negocios locales (citas automáticas 24/7 en el calendario), inmobiliarias (filtro de compradores y reserva de visitas), consultoría B2B (cualificación de leads y agendado de demos) y marcas personales e infoproductos (embudos de venta y edición para redes).
+El sector principal es peluquerías y centros de belleza (reservas online en la agenda real y respuestas por WhatsApp). Ceronix también adapta el sistema a clínicas y negocios locales (citas automáticas 24/7 en el calendario), inmobiliarias (filtro de compradores y reserva de visitas), consultoría B2B (cualificación de leads y agendado de demos) y marcas personales e infoproductos (embudos de venta y edición para redes).
 
 ## Páginas principales
 
 - [Home](https://ceronix.es/): Presentación del Sistema de Crecimiento, Redes con IA, sectores, Mentemprende, clientes, fundador y visión 2030 de Ceronix.
+- [Hoja de ruta](https://ceronix.es/vision): Lo que viene (pago con tarjeta y caja en un solo sistema) y la visión 2030.
 - [Blog](https://ceronix.es/blog): Guías prácticas sobre automatización B2B, cualificación de leads y el Sistema de Crecimiento.
 
 ## Contacto
