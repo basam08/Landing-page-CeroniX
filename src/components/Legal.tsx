@@ -23,9 +23,11 @@ export function Titular() {
           <strong>NIF:</strong> {NIF}
         </li>
       )}
-      <li>
-        <strong>Domicilio:</strong> {DOMICILIO || "Madrid, España"}
-      </li>
+      {DOMICILIO && (
+        <li>
+          <strong>Domicilio:</strong> {DOMICILIO}
+        </li>
+      )}
       <li>
         <strong>Correo:</strong> <a href="mailto:info@ceronix.es">info@ceronix.es</a>
       </li>
