@@ -37,9 +37,9 @@ const BLOCKS: Block[] = [
   },
   {
     eyebrow: "CAPA 2 · MOTOR DE CRECIMIENTO",
-    title: "WhatsApp y citas",
-    desc: "Responde los mensajes, filtra lo que pide cada persona y apunta la cita en tu calendario.",
-    points: ["Respuestas por WhatsApp", "Filtro antes de pasarte el presupuesto", "Citas en tu calendario"],
+    title: "WhatsApp, llamadas y citas",
+    desc: "Responde los mensajes y también las llamadas, filtra lo que pide cada persona y apunta la cita en tu calendario.",
+    points: ["Respuestas por WhatsApp", "También por llamada, con un asistente de voz con IA", "Filtro antes de pasarte el presupuesto", "Citas en tu calendario"],
     Mockup: ChatMockup,
   },
   {

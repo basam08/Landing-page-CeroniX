@@ -94,6 +94,22 @@ export function ChatMockup() {
       <motion.p variants={pop} className="w-fit max-w-[80%] rounded-2xl rounded-bl-sm bg-white/15 px-4 py-2.5 text-white">
         Perfecto, gracias
       </motion.p>
+      <motion.div variants={pop} className="flex items-center gap-3 rounded-2xl bg-white/[0.07] px-4 py-3 text-white">
+        <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-white text-black">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1.02z" />
+          </svg>
+        </span>
+        <span className="flex-1 leading-tight">
+          <span className="block text-sm font-semibold">Llamada contestada</span>
+          <span className="block text-xs text-white/55">Asistente de voz con IA</span>
+        </span>
+        <span className="flex h-5 items-center gap-[3px]" aria-hidden="true">
+          {[8, 16, 11, 20, 13, 7].map((h, i) => (
+            <span key={i} className="w-[3px] rounded-full bg-white/70" style={{ height: h }} />
+          ))}
+        </span>
+      </motion.div>
       <motion.div
         variants={pop}
         className="mx-auto flex items-center gap-2 rounded-full border border-white/25 px-4 py-2 text-xs font-semibold text-white"
@@ -101,7 +117,7 @@ export function ChatMockup() {
         <Check />
         Cita en tu calendario
       </motion.div>
-      <p className="mt-1 text-center text-[11px] text-white/35">Conversación de ejemplo</p>
+      <p className="mt-1 text-center text-[11px] text-white/35">Conversación y llamada de ejemplo</p>
     </Stage>
   );
 }
