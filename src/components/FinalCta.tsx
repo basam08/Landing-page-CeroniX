@@ -1,6 +1,7 @@
 "use client";
 
 import dynamic from "next/dynamic";
+import Link from "next/link";
 import { useState, type FormEvent } from "react";
 import SceneCanvas from "./three/SceneCanvas";
 
@@ -152,6 +153,19 @@ export default function FinalCta() {
                   placeholder="Cuéntanos qué necesitas automatizar"
                   className="w-full rounded-xl border border-black/15 bg-white px-4 py-3 text-black placeholder:text-black/30 focus:outline-none focus:border-black transition-colors resize-none"
                 />
+              </div>
+
+              {/* Información básica de protección de datos (primera capa) */}
+              <div className="rounded-xl bg-neutral-100 px-4 py-3 text-xs leading-relaxed text-black/60">
+                <p className="mb-1 font-semibold text-black/80">Protección de datos</p>
+                <p>
+                  Responsable: Basam El Sbeiai (Ceronix). Finalidad: responder a tu consulta. Legitimación: tu
+                  solicitud. Destinatarios: Formspree, que nos entrega el mensaje (EE. UU.); no vendemos tus datos. Derechos: ver,
+                  corregir o borrar tus datos y otros, en info@ceronix.es.{" "}
+                  <Link href="/privacidad" className="font-semibold text-black underline underline-offset-2">
+                    Más información
+                  </Link>
+                </p>
               </div>
 
               <button

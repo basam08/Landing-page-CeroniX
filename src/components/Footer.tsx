@@ -134,10 +134,10 @@ export default function Footer() {
       <div className="border-t border-white/10">
         <div className="mx-auto max-w-7xl px-6 lg:px-10 py-6 flex flex-col sm:flex-row justify-between items-center gap-3 text-xs text-white/35">
           <p>© 2026 Ceronix. Todos los derechos reservados.</p>
-          <div className="flex gap-6">
-            <a href="#" className="hover:text-white/70 transition-colors">Política de privacidad</a>
-            <a href="#" className="hover:text-white/70 transition-colors">Términos</a>
-            <a href="#" className="hover:text-white/70 transition-colors">Cookies</a>
+          <div className="flex flex-wrap justify-center gap-x-6 gap-y-2">
+            <Link href="/privacidad" className="hover:text-white/70 transition-colors">Política de privacidad</Link>
+            <Link href="/aviso-legal" className="hover:text-white/70 transition-colors">Aviso legal y términos</Link>
+            <Link href="/cookies" className="hover:text-white/70 transition-colors">Cookies</Link>
           </div>
         </div>
       </div>
