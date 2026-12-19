@@ -92,6 +92,8 @@ export default function Footer() {
                 Mentemprende
               </a>
             </li>
+            <li><Link href="/#tarjeta-de-sellos" className="hover:text-white transition-colors">Tarjeta de sellos</Link></li>
+            <li><Link href="/ceronix-2030" className="hover:text-white transition-colors">Ceronix 2030</Link></li>
             <li><Link href="/#nuestro-equipo" className="hover:text-white transition-colors">Nuestro equipo</Link></li>
           </ul>
         </div>
@@ -99,7 +101,7 @@ export default function Footer() {
         <div>
           <p className="text-sm font-bold tracking-wide text-white/80 mb-4">SECTORES</p>
           <ul className="space-y-3 text-sm text-white/50">
-            <li><Link href="/#sectores" className="hover:text-white transition-colors">Peluquerías y Belleza</Link></li>
+            <li><Link href="/peluquerias-madrid" className="hover:text-white transition-colors">Peluquerías en Madrid</Link></li>
             <li><Link href="/#sectores" className="hover:text-white transition-colors">Clínicas y Negocios Locales</Link></li>
             <li><Link href="/#sectores" className="hover:text-white transition-colors">Inmobiliarias</Link></li>
             <li><Link href="/#sectores" className="hover:text-white transition-colors">Consultoría B2B</Link></li>

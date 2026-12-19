@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { motion } from "framer-motion";
 import { useTiltHover } from "@/hooks/useTiltHover";
 import Reveal from "./Reveal";
@@ -126,12 +127,12 @@ function FeaturedSector() {
           dedicas a atender.
         </p>
         <p className="mb-5 text-lg font-bold">Menos tiempo al teléfono, más tiempo con tus clientas</p>
-        <a href="#contacto" className="inline-flex w-fit items-center gap-2 text-sm font-semibold hover:text-white/70">
-          Quiero esto para mi salón
+        <Link href="/peluquerias-madrid" className="inline-flex w-fit items-center gap-2 text-sm font-semibold hover:text-white/70">
+          Ver qué incluye para mi salón
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
             <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
           </svg>
-        </a>
+        </Link>
       </div>
       <div className="relative p-8 md:p-10" aria-hidden="true">
         <div className="rounded-2xl border border-white/10 bg-white/5 p-5">

@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { motion } from "framer-motion";
 import SectionFade from "./SectionFade";
 import Reveal from "./Reveal";
@@ -45,6 +46,12 @@ export default function Vision() {
             Licencia Ceronix: cada local tendrá el suyo, y sus datos
             seguirán siendo suyos.
           </p>
+          <Link
+            href="/ceronix-2030"
+            className="inline-flex rounded-full border border-white/30 px-6 py-3 text-sm font-bold text-white transition-colors hover:bg-white hover:text-black"
+          >
+            Ver el plan hasta 2030 →
+          </Link>
         </motion.div>
         </div>
         <VisionGraphic />

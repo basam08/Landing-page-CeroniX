@@ -85,10 +85,13 @@ export const metadata: Metadata = {
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Organization",
+  "@id": `${SITE_URL}/#organization`,
   name: "Ceronix",
   url: SITE_URL,
   logo: `${SITE_URL}/logo-ceronix.png`,
   description: DESCRIPTION,
+  foundingDate: "2026-07-10",
+  areaServed: { "@type": "Country", name: "España" },
   founder: {
     "@type": "Person",
     name: "Basam El Sbeiai",
