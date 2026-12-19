@@ -16,7 +16,11 @@ const FAQS = [
   },
   {
     q: "¿Qué otros servicios ofrecéis?",
-    a: "Chatbots, aplicaciones, bots de llamada con IA y redes con IA.",
+    a: "Chatbots, aplicaciones, bots de llamada con IA y redes con IA. También trabajamos que te encuentren en Google, en Google Maps, en las respuestas de las IA y, si tienes app, en las tiendas de apps.",
+  },
+  {
+    q: "¿Podéis ponerme el primero en Google o en Google Maps?",
+    a: "No podemos prometerlo, ni nosotros ni nadie. Google no vende puestos en sus resultados locales. Lo que hacemos es dejar bien tu web y tu ficha, medir tu visibilidad y enseñarte cómo cambia.",
   },
   {
     // TODO: Basam debe confirmar las condiciones (permanencia y mantenimiento).

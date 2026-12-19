@@ -5,6 +5,8 @@ import GrowthOverview from "@/components/GrowthOverview";
 import System from "@/components/System";
 import Hardware from "@/components/Hardware";
 import Sellos from "@/components/Sellos";
+import Visibilidad from "@/components/Visibilidad";
+import GoogleMaps from "@/components/GoogleMaps";
 import Guarantee from "@/components/Guarantee";
 import DemoChat from "@/components/DemoChat";
 import Confianza from "@/components/Confianza";
@@ -34,6 +36,8 @@ export default function Home() {
         <System />
         <Hardware />
         <Sellos />
+        <Visibilidad />
+        <GoogleMaps />
         <Guarantee />
         <Sectors />
         <Projects />
