@@ -17,6 +17,7 @@ import Vision from "@/components/Vision";
 import Projects from "@/components/Projects";
 import MotionProvider from "@/components/MotionProvider";
 import Faq from "@/components/Faq";
+import LocalCompleto from "@/components/LocalCompleto";
 import FinalCta from "@/components/FinalCta";
 import Footer from "@/components/Footer";
 
@@ -46,6 +47,7 @@ export default function Home() {
         <Founder />
         <Vision />
         <Faq />
+        <LocalCompleto />
         <FinalCta />
       </main>
       <Footer />
