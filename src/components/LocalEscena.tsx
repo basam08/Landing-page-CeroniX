@@ -67,6 +67,22 @@ export default function LocalEscena({ step, reduced }: { step: number; reduced: 
     const t = window.setTimeout(() => setAt(step), 1150);
     return () => window.clearTimeout(t);
   }, [step]);
+  // Paso de los sellos: 0 suma el sello, 1 acepta los avisos, 2 coge el móvil y le llega uno.
+  const [scene, setScene] = useState({ step: 0, stage: 0 });
+  useEffect(() => {
+    if (step !== 6) {
+      // Al salir se reinicia, para que «Ver otra vez» empiece desde el sello
+      const reset = window.setTimeout(() => setScene({ step: 0, stage: 0 }), 0);
+      return () => window.clearTimeout(reset);
+    }
+    const timers = [
+      window.setTimeout(() => setScene({ step: 6, stage: 1 }), 2400),
+      window.setTimeout(() => setScene({ step: 6, stage: 2 }), 3900),
+    ];
+    return () => timers.forEach(window.clearTimeout);
+  }, [step]);
+  const stage = step === 7 || (step === 6 && reduced) ? 2 : step === 6 && scene.step === 6 ? scene.stage : 0;
+  const notified = stage === 2;
   const move = { duration: reduced ? 0 : 1.15, ease: "easeInOut" as const };
   const lit = (i: number) => (step === i ? "fill-white" : "fill-neutral-500");
 
@@ -208,6 +224,23 @@ export default function LocalEscena({ step, reduced }: { step: number; reduced: 
       <motion.g initial={false} animate={CLIENT[step]} transition={move}>
         <g transform={`translate(0 ${FLOOR})`}>
           <Persona walking={walking} seated={step === 4 && !walking} />
+          {/* Coge el móvil */}
+          <motion.g
+            initial={false}
+            animate={{ opacity: notified ? 1 : 0, y: notified ? 0 : 26 }}
+            transition={{ duration: reduced ? 0 : 0.45, ease: "easeOut" }}
+          >
+            <path d="M10 -74 L24 -64 L31 -80" fill="none" className="stroke-white" strokeWidth="10" strokeLinecap="round" strokeLinejoin="round" />
+            <motion.g
+              initial={false}
+              animate={notified && !reduced ? { rotate: [0, -12, 12, -12, 12, 0] } : { rotate: 0 }}
+              transition={{ duration: 0.5, delay: 0.5 }}
+              style={{ transformBox: "fill-box", originX: 0.5, originY: 0.5 }}
+            >
+              <rect x="22" y="-110" width="20" height="34" rx="4" className="fill-black stroke-white" strokeWidth="3" />
+              <rect x="26" y="-103" width="12" height="7" rx="2" className="fill-white" />
+            </motion.g>
+          </motion.g>
         </g>
       </motion.g>
       {/* El sillón tapa las piernas cuando se sienta */}
@@ -242,8 +275,20 @@ export default function LocalEscena({ step, reduced }: { step: number; reduced: 
           Sí, te la cambio.
         </text>
       </Globo>
-      <Globo show={step === 6}>
-        <rect x="846" y="196" width="130" height="74" rx="14" className="fill-white" />
+      <Globo show={step === 6 && !notified}>
+        <rect x="846" y="168" width="130" height="102" rx="14" className="fill-white" />
+        <text x="860" y="194" className="fill-black text-[14px] font-bold">
+          Avisos
+        </text>
+        <rect x="926" y="180" width="36" height="20" rx="10" className={`transition-colors duration-300 ${stage >= 1 ? "fill-black" : "fill-neutral-400"}`} />
+        <motion.circle
+          cy="190"
+          r="7"
+          className="fill-white"
+          initial={false}
+          animate={{ cx: stage >= 1 ? 952 : 936 }}
+          transition={{ duration: reduced ? 0 : 0.3 }}
+        />
         {Array.from({ length: 10 }, (_, n) => (
           <motion.circle
             key={n}
@@ -258,6 +303,30 @@ export default function LocalEscena({ step, reduced }: { step: number; reduced: 
           />
         ))}
       </Globo>
+      {/* La notificación que le llega */}
+      <motion.g
+        initial={false}
+        animate={notified ? { opacity: 1, scale: 1 } : { opacity: 0, scale: 0.5 }}
+        transition={notified && !reduced ? { type: "spring", stiffness: 380, damping: 20, delay: 0.7 } : { duration: 0.15 }}
+        style={{ transformBox: "fill-box", originX: 0.88, originY: 1 }}
+      >
+        <path d="M944 246 L957 268 L962 246 Z" className="fill-white" />
+        <rect x="772" y="180" width="204" height="68" rx="16" className="fill-white" />
+        <rect x="784" y="196" width="36" height="36" rx="9" className="fill-black" />
+        <path
+          d="M795 218 h14 M797 218 v-6 a5 5 0 0 1 10 0 v6 M801 222 h2"
+          fill="none"
+          className="stroke-white"
+          strokeWidth="2.5"
+          strokeLinecap="round"
+        />
+        <text x="830" y="210" className="fill-black text-[14px] font-bold">
+          Tu peluquería
+        </text>
+        <text x="830" y="230" className="fill-black/75 text-[13px]">
+          Hueco libre el jueves
+        </text>
+      </motion.g>
     </svg>
   );
 }

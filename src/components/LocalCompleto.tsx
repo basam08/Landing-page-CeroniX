@@ -7,6 +7,7 @@ import LocalEscena from "./LocalEscena";
 import Reveal from "./Reveal";
 
 const STEP_MS = 5000;
+const STAMPS_MS = 8500; // sello, permiso, móvil y notificación
 
 // x e y: posición del número sobre la escena, en % (ver LocalEscena.tsx).
 const STOPS = [
@@ -16,8 +17,8 @@ const STOPS = [
   { x: 49, y: 51, service: "Agenda conectada", title: "Llega y ya le esperas", text: "La cita estaba en tu calendario, sin apuntarla a mano. Da igual si vino por la web, por WhatsApp o por teléfono." },
   { x: 71.2, y: 52, service: "Redes con IA", title: "Tu trabajo se convierte en vídeo", text: "Con su permiso, grabas con el móvil. Ceronix edita el vídeo, y tú lo revisas y lo publicas." },
   { x: 82.8, y: 51, service: "Caja y datáfono", soon: true, title: "Paga y queda apuntado", text: "El cobro, la caja y la agenda se ponen al día a la vez." },
-  { x: 89.5, y: 60, service: "Tarjeta de sellos", soon: true, title: "Se lleva un motivo para volver", text: "Suma un sello en el móvil. Si ha dado permiso, también le llegan tus novedades." },
-  { x: 56, y: 6, service: "Seguimiento automático", title: "Y tú, a lo tuyo", text: "Las tareas repetidas se hacen solas, con tu correo y las herramientas que ya usas. Todo conectado en un solo sistema." },
+  { x: 89.5, y: 60, service: "Sellos y avisos", soon: true, title: "Se lleva un motivo para volver", text: "Suma un sello y acepta los avisos. Otro día coge el móvil y ahí está tu novedad. Sin su permiso, no se envía nada." },
+  { x: 56, y: 6, cam: 50, service: "Seguimiento automático", title: "Y tú, a lo tuyo", text: "Las tareas repetidas se hacen solas, con tu correo y las herramientas que ya usas. Todo conectado en un solo sistema." },
 ];
 
 const OTHERS = [
@@ -42,7 +43,7 @@ export default function LocalCompleto() {
     const t = window.setTimeout(() => {
       setStep(step + 1);
       if (step + 1 === STOPS.length - 1) setPlaying(false);
-    }, STEP_MS);
+    }, step === 6 ? STAMPS_MS : STEP_MS);
     return () => window.clearTimeout(t);
   }, [playing, step]);
 
