@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { PRECIO_EMPLEO, PRECIO_RESENAS } from "@/lib/pagos";
 import Reveal from "./Reveal";
 import RobotGrafico from "./RobotGrafico";
 
@@ -6,6 +7,7 @@ const ROBOTS = [
   {
     href: "/robots#empleo",
     quien: "empleo" as const,
+    ...PRECIO_EMPLEO,
     para: "Para quien busca trabajo",
     nombre: "Asistente de empleo",
     texto: "Ordena las ofertas según lo que sabes hacer, te avisa de las que huelen a estafa y te prepara la carta y el CV.",
@@ -15,6 +17,7 @@ const ROBOTS = [
   {
     href: "/robots#resenas",
     quien: "resenas" as const,
+    ...PRECIO_RESENAS,
     para: "Para negocios con clientes",
     nombre: "Asistente de reseñas de Google",
     texto: "Pide su opinión a cada cliente después de la visita y te propone cómo contestar en Google.",
@@ -38,6 +41,8 @@ export default function Robots() {
                 <span className={`text-sm font-semibold ${r.suave}`}>{r.para}</span>
                 <h3 className="mt-3 text-3xl font-extrabold tracking-tight md:text-4xl">{r.nombre}</h3>
                 <p className={`mt-4 max-w-md leading-relaxed ${r.suave}`}>{r.texto}</p>
+                <p className="mt-6 text-3xl font-extrabold tracking-tight">{r.precio}</p>
+                <p className={`mt-1 text-sm ${r.suave}`}>{r.detalle}</p>
                 <span className="mt-6 font-bold underline-offset-4 group-hover:underline">Probar el ejemplo</span>
                 <RobotGrafico quien={r.quien} className="-mx-8 mt-auto h-80 md:-mx-10 md:h-[26rem]" />
               </Link>

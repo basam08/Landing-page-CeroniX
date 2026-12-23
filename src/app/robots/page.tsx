@@ -8,7 +8,7 @@ import Reveal from "@/components/Reveal";
 import RobotEmpleoDemo from "@/components/RobotEmpleoDemo";
 import RobotGrafico from "@/components/RobotGrafico";
 import RobotResenasDemo from "@/components/RobotResenasDemo";
-import { PAGO_EMPLEO, PAGO_RESENAS } from "@/lib/pagos";
+import { PAGO_EMPLEO, PAGO_RESENAS, PRECIO_EMPLEO, PRECIO_RESENAS } from "@/lib/pagos";
 
 const TITLE = "Robots de Ceronix: asistente de empleo y de reseñas";
 const DESCRIPTION =
@@ -71,25 +71,29 @@ export default function RobotsPage() {
             <Reveal className="lg:sticky lg:top-28 lg:self-start">
               <h2 className="text-4xl font-extrabold tracking-tight text-balance text-black">Asistente de empleo</h2>
               <p className="mt-5 text-lg leading-relaxed text-black/60">Pega las ofertas que veas. Él las ordena según lo que sabes hacer. Cambia lo que sabe Lucía y mira cómo se mueven.</p>
+              <p className="mt-6 text-2xl font-extrabold tracking-tight text-black">{PRECIO_EMPLEO.precio}</p>
+              <p className="mt-1 text-black/60">{PRECIO_EMPLEO.detalle}</p>
             </Reveal>
             <Reveal delay={0.1}>
               <RobotEmpleoDemo />
             </Reveal>
           </div>
           <Puntos xs={EMPLEO} />
-          <Comprar pago={PAGO_EMPLEO} precio="29 €" detalle="Un solo pago." boton="Comprar el asistente de empleo" />
+          <Comprar pago={PAGO_EMPLEO} {...PRECIO_EMPLEO} boton="Comprar el asistente de empleo" />
         </section>
 
         <section id="resenas" className="mx-auto max-w-7xl scroll-mt-24 px-6 py-16 lg:px-10">
           <Reveal className="mb-10 max-w-2xl">
             <h2 className="text-4xl font-extrabold tracking-tight text-balance text-black">Asistente de reseñas de Google</h2>
             <p className="mt-5 text-lg leading-relaxed text-black/60">Pide su opinión a todos tus clientes por WhatsApp y te propone una respuesta. Si el mensaje incumple las normas de Google, no sale.</p>
+            <p className="mt-6 text-2xl font-extrabold tracking-tight text-black">{PRECIO_RESENAS.precio}</p>
+            <p className="mt-1 text-black/60">{PRECIO_RESENAS.detalle}</p>
           </Reveal>
           <Reveal>
             <RobotResenasDemo />
           </Reveal>
           <Puntos xs={RESENAS} />
-          <Comprar pago={PAGO_RESENAS} precio="29 € al mes" detalle="Más 99 € de instalación, una sola vez. El primer día pagas 128 €." boton="Contratar el asistente de reseñas" />
+          <Comprar pago={PAGO_RESENAS} {...PRECIO_RESENAS} boton="Contratar el asistente de reseñas" />
         </section>
 
         <section className="mx-auto max-w-4xl px-6 pt-16 pb-32 lg:px-10">
