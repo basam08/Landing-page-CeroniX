@@ -92,6 +92,7 @@ export default function Footer() {
                 Mentemprende
               </a>
             </li>
+            <li><Link href="/robots" className="hover:text-white transition-colors">Robots</Link></li>
             <li><Link href="/#tarjeta-de-sellos" className="hover:text-white transition-colors">Tarjeta de sellos</Link></li>
             <li><Link href="/ceronix-2030" className="hover:text-white transition-colors">Ceronix 2030</Link></li>
             <li><Link href="/#nuestro-equipo" className="hover:text-white transition-colors">Nuestro equipo</Link></li>

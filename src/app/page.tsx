@@ -15,6 +15,7 @@ import Testimonials from "@/components/Testimonials";
 import Founder from "@/components/Founder";
 import Vision from "@/components/Vision";
 import Projects from "@/components/Projects";
+import Robots from "@/components/Robots";
 import MotionProvider from "@/components/MotionProvider";
 import Faq from "@/components/Faq";
 import LocalCompleto from "@/components/LocalCompleto";
@@ -41,6 +42,7 @@ export default function Home() {
         <GoogleMaps />
         <Guarantee />
         <Sectors />
+        <Robots />
         <Projects />
         <Testimonials />
         <Confianza />

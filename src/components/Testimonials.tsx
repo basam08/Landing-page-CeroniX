@@ -27,6 +27,17 @@ const CLIENTS = [
     url: "https://anaselsbeiai.com",
     imgClass: "h-16 md:h-20",
   },
+  {
+    id: "holodex",
+    name: "HOLODEX",
+    // TODO: Basam debe confirmar esta etiqueta.
+    label: "Tienda Online & Marketplace",
+    logo: "/logo-holodex.png",
+    logoWidth: 1319,
+    logoHeight: 656,
+    url: "https://holodex.shop",
+    imgClass: "h-20 md:h-24",
+  },
 ];
 
 // TODO: Basam debe confirmar "equipo técnico" y "tiempo récord".
@@ -108,7 +119,7 @@ export default function Testimonials() {
           </h2>
         </div>
 
-        <div className="grid sm:grid-cols-2 gap-6 max-w-2xl items-start">
+        <div className="grid sm:grid-cols-3 gap-6 max-w-4xl items-start">
           {CLIENTS.map((c, i) => (
             <ClientLogo key={c.id} c={c} index={i} />
           ))}

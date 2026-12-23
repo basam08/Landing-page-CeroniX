@@ -24,6 +24,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
+      url: "https://ceronix.es/robots",
+      lastModified: new Date("2026-12-23"),
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
+    {
       url: "https://ceronix.es/ceronix-2030",
       lastModified: new Date("2026-12-19"),
       changeFrequency: "monthly",

@@ -9,6 +9,7 @@ const LINKS = [
   { href: "/#redes-con-ia", label: "Redes con IA" },
   { href: "/#sectores", label: "Sectores" },
   { href: "/#clientes", label: "Clientes" },
+  { href: "/#robots", label: "Robots" },
   { href: "/#proyectos", label: "Proyectos" },
   { href: "/#nuestro-equipo", label: "Nuestro equipo" },
   { href: "/#faq", label: "FAQ" },
@@ -44,7 +45,7 @@ export default function Nav() {
           <span className="text-xl font-extrabold tracking-tight text-black">CERONIX</span>
         </Link>
 
-        <div className="hidden xl:flex items-center gap-5">
+        <div className="hidden xl:flex items-center gap-3.5 2xl:gap-5">
           {LINKS.map((l) => (
             <Link
               key={l.href}
