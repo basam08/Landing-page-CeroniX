@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 // Si cambia un proveedor, el formulario o se activa el chat de ejemplo, hay que actualizar esta página.
 export default function Privacidad() {
   return (
-    <Legal title="Política de privacidad">
+    <Legal title="Política de privacidad" fecha="23 de diciembre de 2026">
       <p>
         En resumen: solo usamos los datos que nos das para contestarte y, si trabajamos juntos, para darte el servicio.
         No los vendemos ni te enviamos publicidad sin tu permiso.
@@ -34,6 +34,11 @@ export default function Privacidad() {
         </li>
         <li>
           <strong>Clientes:</strong> los datos necesarios para el contrato, el servicio, los cobros y las facturas.
+        </li>
+        <li>
+          <strong>Compras:</strong> tu nombre, tu correo, lo que has comprado y el estado del pago, para cobrarte,
+          entregártelo y atender bajas y devoluciones. La tarjeta la escribes en la página de Stripe y nosotros no vemos
+          su número completo.
         </li>
         <li>
           <strong>Datos técnicos:</strong> nuestro proveedor de alojamiento trata datos como la dirección IP para
@@ -104,6 +109,12 @@ export default function Privacidad() {
         <li>
           <strong>WhatsApp (Meta):</strong> si decides escribirnos por ahí.{" "}
           <a href="https://www.whatsapp.com/legal/privacy-policy-eea" target="_blank" rel="noopener noreferrer">
+            Su política
+          </a>
+        </li>
+        <li>
+          <strong>Stripe:</strong> pagos de los asistentes.{" "}
+          <a href="https://stripe.com/es/privacy" target="_blank" rel="noopener noreferrer">
             Su política
           </a>
         </li>

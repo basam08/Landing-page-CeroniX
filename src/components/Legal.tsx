@@ -44,7 +44,7 @@ const PAGES = [
   { href: "/cookies", label: "Cookies" },
 ];
 
-export default function Legal({ title, children }: { title: string; children: ReactNode }) {
+export default function Legal({ title, fecha = "19 de diciembre de 2026", children }: { title: string; fecha?: string; children: ReactNode }) {
   return (
     <MotionProvider>
       <Nav />
@@ -57,7 +57,7 @@ export default function Legal({ title, children }: { title: string; children: Re
             [&_ul]:mb-4 [&_ul]:list-disc [&_ul]:pl-5"
         >
           <h1 className="mb-4 text-4xl font-extrabold tracking-tight text-balance text-black md:text-5xl">{title}</h1>
-          <p className="text-sm text-black/55">Última actualización: 19 de diciembre de 2026</p>
+          <p className="text-sm text-black/55">Última actualización: {fecha}</p>
           {children}
           <nav aria-label="Textos legales" className="mt-16 flex flex-wrap gap-x-6 gap-y-3 border-t border-black/10 pt-6 text-sm">
             {PAGES.map((p) => (
