@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Comprar from "@/components/Comprar";
 import Footer from "@/components/Footer";
 import MotionProvider from "@/components/MotionProvider";
 import Nav from "@/components/Nav";
@@ -7,6 +8,7 @@ import Reveal from "@/components/Reveal";
 import RobotEmpleoDemo from "@/components/RobotEmpleoDemo";
 import RobotGrafico from "@/components/RobotGrafico";
 import RobotResenasDemo from "@/components/RobotResenasDemo";
+import { PAGO_EMPLEO, PAGO_RESENAS } from "@/lib/pagos";
 
 const TITLE = "Robots de Ceronix: asistente de empleo y de reseñas";
 const DESCRIPTION =
@@ -75,6 +77,7 @@ export default function RobotsPage() {
             </Reveal>
           </div>
           <Puntos xs={EMPLEO} />
+          <Comprar pago={PAGO_EMPLEO} precio="29 €" detalle="Un solo pago." boton="Comprar el asistente de empleo" />
         </section>
 
         <section id="resenas" className="mx-auto max-w-7xl scroll-mt-24 px-6 py-16 lg:px-10">
@@ -86,6 +89,7 @@ export default function RobotsPage() {
             <RobotResenasDemo />
           </Reveal>
           <Puntos xs={RESENAS} />
+          <Comprar pago={PAGO_RESENAS} precio="29 € al mes" detalle="Más 99 € de instalación, una sola vez. El primer día pagas 128 €." boton="Contratar el asistente de reseñas" />
         </section>
 
         <section className="mx-auto max-w-4xl px-6 pt-16 pb-32 lg:px-10">
