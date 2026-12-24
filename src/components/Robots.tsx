@@ -34,7 +34,7 @@ export default function Robots() {
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
         <Reveal className="mb-12 max-w-3xl">
           <h2 className="text-4xl font-extrabold tracking-tight text-balance text-black md:text-5xl">Robots que preparan el trabajo. Tú decides.</h2>
-          <p className="mt-5 text-lg leading-relaxed text-black/60">Dos programas nuestros que usas por tu cuenta. Los estamos probando y puedes ver cómo funcionan.</p>
+          <p className="mt-5 text-lg leading-relaxed text-black/60">Dos programas nuestros que usas por tu cuenta. Puedes probar un ejemplo y descargar su guía gratis.</p>
         </Reveal>
         <div className="grid gap-5 md:grid-cols-2">
           {ROBOTS.map((r, i) => (

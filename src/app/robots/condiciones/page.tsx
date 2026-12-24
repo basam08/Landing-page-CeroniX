@@ -5,17 +5,12 @@ import Legal, { Titular } from "@/components/Legal";
 export const metadata: Metadata = {
   title: "Condiciones de venta de los asistentes",
   description: "Qué compras, cuánto cuesta, cómo te das de baja y cómo pides una devolución.",
-  robots: { index: false, follow: false },
 };
 
-// Al empezar a vender: revisión de un profesional, quitar el aviso y el noindex.
+// Pendiente: que las revise un profesional.
 export default function Condiciones() {
   return (
-    <Legal title="Condiciones de venta de los asistentes" fecha="23 de diciembre de 2026">
-      <p className="mt-6 rounded-2xl bg-amber-100 p-5 text-black">
-        <strong>Los asistentes todavía no están a la venta.</strong> Estas condiciones pueden cambiar antes de que lo estén.
-      </p>
-
+    <Legal title="Condiciones de venta de los asistentes" fecha="24 de diciembre de 2026">
       <h2>1. Quién vende</h2>
       <Titular />
 

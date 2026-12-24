@@ -8,7 +8,7 @@ import Reveal from "@/components/Reveal";
 import RobotEmpleoDemo from "@/components/RobotEmpleoDemo";
 import RobotGrafico from "@/components/RobotGrafico";
 import RobotResenasDemo from "@/components/RobotResenasDemo";
-import { PAGO_EMPLEO, PAGO_RESENAS, PRECIO_EMPLEO, PRECIO_RESENAS } from "@/lib/pagos";
+import { GUIA_EMPLEO, GUIA_RESENAS, PAGO_EMPLEO, PAGO_RESENAS, PRECIO_EMPLEO, PRECIO_RESENAS } from "@/lib/pagos";
 
 const TITLE = "Robots de Ceronix: asistente de empleo y de reseñas";
 const DESCRIPTION =
@@ -35,7 +35,8 @@ const FAQS = [
   ["¿El asistente se apunta solo a las ofertas?", "No. Las normas de LinkedIn no permiten bots, e InfoJobs puede bloquear cuentas que se apuntan en masa. Te lo deja preparado y la envías tú."],
   ["¿Me garantiza encontrar trabajo o tener más reseñas?", "No. Te ahorra pasos. Lo que decidan las empresas o tus clientes no depende de nosotros."],
   ["¿Dónde se guardan los datos?", "En tu ordenador. Puedes descargarlos o borrarlos todos cuando quieras."],
-  ["¿Se pueden usar ya?", "Los estamos probando con pocas personas. Escríbenos y te contamos cómo participar."],
+  ["¿Se conecta con LinkedIn o InfoJobs?", "Con LinkedIn no: copias la oferta y la pegas. Con InfoJobs y Adzuna puedes activar la búsqueda con tus propias claves. La guía explica cómo."],
+  ["¿Qué necesito para usarlos?", "Un ordenador con Windows 10 u 11 de 64 bits. Para las reseñas, además, la ficha de tu negocio en Google y WhatsApp."],
 ];
 
 function Puntos({ xs }: { xs: string[][] }) {
@@ -60,7 +61,7 @@ export default function RobotsPage() {
           <Reveal>
             <h1 className="text-5xl font-extrabold tracking-tight text-balance text-black md:text-6xl">Robots que preparan el trabajo. Tú decides.</h1>
             <p className="mt-8 max-w-xl text-xl leading-relaxed text-black/60">
-              Uno te ayuda a buscar empleo. El otro, a que tus clientes cuenten su opinión en Google. Están en pruebas y aquí tienes un ejemplo de cada uno.
+              Uno te ayuda a buscar empleo. El otro, a que tus clientes cuenten su opinión en Google. Aquí tienes un ejemplo de cada uno y una guía gratuita.
             </p>
           </Reveal>
           <RobotGrafico quien="los-dos" className="h-80 overflow-hidden rounded-3xl bg-neutral-100 sm:h-[28rem] lg:h-[34rem]" />
@@ -79,7 +80,7 @@ export default function RobotsPage() {
             </Reveal>
           </div>
           <Puntos xs={EMPLEO} />
-          <Comprar pago={PAGO_EMPLEO} {...PRECIO_EMPLEO} boton="Comprar el asistente de empleo" />
+          <Comprar pago={PAGO_EMPLEO} {...PRECIO_EMPLEO} boton="Comprar el asistente de empleo" guia={GUIA_EMPLEO} />
         </section>
 
         <section id="resenas" className="mx-auto max-w-7xl scroll-mt-24 px-6 py-16 lg:px-10">
@@ -93,7 +94,7 @@ export default function RobotsPage() {
             <RobotResenasDemo />
           </Reveal>
           <Puntos xs={RESENAS} />
-          <Comprar pago={PAGO_RESENAS} {...PRECIO_RESENAS} boton="Contratar el asistente de reseñas" />
+          <Comprar pago={PAGO_RESENAS} {...PRECIO_RESENAS} boton="Contratar el asistente de reseñas" guia={GUIA_RESENAS} />
         </section>
 
         <section className="mx-auto max-w-4xl px-6 pt-16 pb-32 lg:px-10">
@@ -107,7 +108,7 @@ export default function RobotsPage() {
             ))}
           </dl>
           <Link href="/#contacto" className="mt-12 inline-block rounded-full bg-black px-8 py-4 font-bold text-white transition-colors hover:bg-black/80">
-            Quiero probar uno
+            Tengo una duda
           </Link>
         </section>
       </main>

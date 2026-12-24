@@ -13,5 +13,10 @@ function enlace(v: string | undefined) {
 
 export type Pago = NonNullable<ReturnType<typeof enlace>>;
 
-export const PAGO_EMPLEO = enlace(process.env.PAGO_EMPLEO);
-export const PAGO_RESENAS = enlace(process.env.PAGO_RESENAS);
+// Las variables de entorno solo hacen falta para probar otro enlace en local.
+export const PAGO_EMPLEO = enlace(process.env.PAGO_EMPLEO || "https://buy.stripe.com/dRmfZh3Np3Oo4Rn7KF5os00");
+export const PAGO_RESENAS = enlace(process.env.PAGO_RESENAS || "https://buy.stripe.com/cNibJ12Jl4Ss1Fb3up5os01");
+
+// Guías gratuitas. Se generan con ceronix-productos/guias/crear.mjs
+export const GUIA_EMPLEO = "/guias/guia-asistente-empleo.pdf";
+export const GUIA_RESENAS = "/guias/guia-asistente-resenas.pdf";
