@@ -38,6 +38,28 @@ const CLIENTS = [
     url: "https://holodex.shop",
     imgClass: "h-20 md:h-24",
   },
+  {
+    id: "autohueco",
+    name: "AutoHueco",
+    // TODO: Basam debe confirmar esta etiqueta.
+    label: "Cita online para talleres y lavaderos",
+    logo: "/logo-autohueco.png",
+    logoWidth: 590,
+    logoHeight: 700,
+    url: "https://autohueco.es",
+    imgClass: "h-24 md:h-28",
+  },
+  {
+    id: "ultimarisa",
+    name: "Última Risa",
+    // TODO: Basam debe confirmar esta etiqueta.
+    label: "Desarrollo personal y emprendimiento",
+    logo: "/logo-ultima-risa.png",
+    logoWidth: 700,
+    logoHeight: 219,
+    url: "https://ultimarisa.es",
+    imgClass: "h-14 md:h-16",
+  },
 ];
 
 // TODO: Basam debe confirmar "equipo técnico" y "tiempo récord".
@@ -68,7 +90,7 @@ function ClientLogo({ c, index }: { c: (typeof CLIENTS)[number]; index: number }
       onMouseMove={tilt.onMouseMove}
       onMouseLeave={tilt.onMouseLeave}
       style={tilt.style}
-      className="group [transform-style:preserve-3d]"
+      className="group w-full sm:w-[30%] [transform-style:preserve-3d]"
     >
       <a
         href={c.url}
@@ -119,7 +141,7 @@ export default function Testimonials() {
           </h2>
         </div>
 
-        <div className="grid sm:grid-cols-3 gap-6 max-w-4xl items-start">
+        <div className="mx-auto flex max-w-4xl flex-wrap items-start justify-center gap-6">
           {CLIENTS.map((c, i) => (
             <ClientLogo key={c.id} c={c} index={i} />
           ))}
