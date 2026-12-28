@@ -60,6 +60,17 @@ const CLIENTS = [
     url: "https://ultimarisa.es",
     imgClass: "h-14 md:h-16",
   },
+  {
+    id: "hubexpert",
+    name: "HubExpert",
+    // TODO: Basam debe confirmar esta etiqueta.
+    label: "Biblioteca de prompts de IA",
+    logo: "/logo-hubexpert-marca.png",
+    logoWidth: 700,
+    logoHeight: 490,
+    url: "https://hubexpert.org",
+    imgClass: "h-20 md:h-24",
+  },
 ];
 
 // TODO: Basam debe confirmar "equipo técnico" y "tiempo récord".
