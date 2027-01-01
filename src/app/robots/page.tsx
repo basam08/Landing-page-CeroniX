@@ -29,12 +29,12 @@ const EMPLEO = [
 const RESENAS = [
   ["Solo con permiso", "Escribe a quien te lo ha dado. Si alguien pide la baja, no vuelve a recibir nada."],
   ["En su momento", "Unas horas después de la visita, dentro de tu horario y con un tope al día."],
-  ["Con cuidado", "Te avisa si una reseña habla de salud, de denuncias o lleva datos personales."],
+  ["Con cuidado", "Te avisa si una reseña habla de salud, de denuncias, nombra a alguien de tu equipo o lleva datos personales."],
 ];
 const FAQS = [
   ["¿El asistente se apunta solo a las ofertas?", "No. Las normas de LinkedIn no permiten bots, e InfoJobs puede bloquear cuentas que se apuntan en masa. Te lo deja preparado y la envías tú."],
   ["¿Me garantiza encontrar trabajo o tener más reseñas?", "No. Te ahorra pasos. Lo que decidan las empresas o tus clientes no depende de nosotros."],
-  ["¿Dónde se guardan los datos?", "En tu ordenador. Puedes descargarlos o borrarlos todos cuando quieras."],
+  ["¿Dónde se guardan los datos?", "En tu ordenador. Puedes descargarlos, pasarlos a otro ordenador o borrarlos cuando quieras."],
   ["¿Se conecta con LinkedIn o InfoJobs?", "Con LinkedIn no: copias la oferta y la pegas. Con InfoJobs y Adzuna puedes activar la búsqueda con tus propias claves. La guía explica cómo."],
   ["¿Qué necesito para usarlos?", "Un ordenador con Windows 10 u 11 de 64 bits. Para las reseñas, además, la ficha de tu negocio en Google y WhatsApp."],
 ];
@@ -86,7 +86,7 @@ export default function RobotsPage() {
         <section id="resenas" className="mx-auto max-w-7xl scroll-mt-24 px-6 py-16 lg:px-10">
           <Reveal className="mb-10 max-w-2xl">
             <h2 className="text-4xl font-extrabold tracking-tight text-balance text-black">Asistente de reseñas de Google</h2>
-            <p className="mt-5 text-lg leading-relaxed text-black/60">Pide su opinión a todos tus clientes por WhatsApp y te propone una respuesta. Si el mensaje incumple las normas de Google, no sale.</p>
+            <p className="mt-5 text-lg leading-relaxed text-black/60">Pide su opinión a todos tus clientes por WhatsApp: pulsas un botón, el mensaje sale escrito y tú lo envías. Te propone una respuesta para cada reseña. Revisa que tu mensaje cumpla las normas de Google y trae tres ya revisados.</p>
             <p className="mt-6 text-2xl font-extrabold tracking-tight text-black">{PRECIO_RESENAS.precio}</p>
             <p className="mt-1 text-black/60">{PRECIO_RESENAS.detalle}</p>
           </Reveal>

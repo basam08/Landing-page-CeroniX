@@ -43,7 +43,7 @@ export default function RobotResenasDemo() {
         </div>
         <p className="mt-6 whitespace-pre-line rounded-2xl rounded-bl-md bg-white/10 p-4 leading-relaxed">{m.texto + FINAL}</p>
         <p aria-live="polite" className="mt-auto pt-6 font-semibold">
-          {m.no ? `No sale. ${m.no}` : "Sale en tu horario, y una sola vez por persona."}
+          {m.no ? `No sale. ${m.no}` : "Sale en tu horario. A la misma persona no se le vuelve a escribir hasta pasados 180 días (puedes cambiarlo, nunca menos de 30)."}
         </p>
       </div>
 
